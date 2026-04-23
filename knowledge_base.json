@@ -1,0 +1,2633 @@
+[
+  {
+    "id": 1,
+    "conditions": {
+      "education_level": "Degree",
+      "field_of_study": "Medicine & Health Sciences",
+      "exact_degree": "General Surgery",
+      "primary_interest": "Direct Care / Client Facing",
+      "experience": "None"
+    },
+    "recommendation": {
+      "career_specialization": "Junior Attending Surgeon",
+      "reasoning": "Based on your Degree in General Surgery, your interest in Direct Care / Client Facing, and having None experience, you are perfectly aligned for this role."
+    }
+  },
+  {
+    "id": 2,
+    "conditions": {
+      "education_level": "Degree",
+      "field_of_study": "Medicine & Health Sciences",
+      "exact_degree": "General Surgery",
+      "primary_interest": "Direct Care / Client Facing",
+      "experience": "1-3 Years"
+    },
+    "recommendation": {
+      "career_specialization": "Attending Surgeon",
+      "reasoning": "Based on your Degree in General Surgery, your interest in Direct Care / Client Facing, and having 1-3 Years experience, you are perfectly aligned for this role."
+    }
+  },
+  {
+    "id": 3,
+    "conditions": {
+      "education_level": "Degree",
+      "field_of_study": "Medicine & Health Sciences",
+      "exact_degree": "General Surgery",
+      "primary_interest": "Direct Care / Client Facing",
+      "experience": "3+ Years"
+    },
+    "recommendation": {
+      "career_specialization": "Senior Attending Surgeon",
+      "reasoning": "Based on your Degree in General Surgery, your interest in Direct Care / Client Facing, and having 3+ Years experience, you are perfectly aligned for this role."
+    }
+  },
+  {
+    "id": 4,
+    "conditions": {
+      "education_level": "Diploma",
+      "field_of_study": "Medicine & Health Sciences",
+      "exact_degree": "General Surgery",
+      "primary_interest": "Direct Care / Client Facing",
+      "experience": "None"
+    },
+    "recommendation": {
+      "career_specialization": "Junior Assistant Attending Surgeon",
+      "reasoning": "Based on your Diploma in General Surgery, your interest in Direct Care / Client Facing, and having None experience, you are perfectly aligned for this role."
+    }
+  },
+  {
+    "id": 5,
+    "conditions": {
+      "education_level": "Diploma",
+      "field_of_study": "Medicine & Health Sciences",
+      "exact_degree": "General Surgery",
+      "primary_interest": "Direct Care / Client Facing",
+      "experience": "1-3 Years"
+    },
+    "recommendation": {
+      "career_specialization": "Assistant Attending Surgeon",
+      "reasoning": "Based on your Diploma in General Surgery, your interest in Direct Care / Client Facing, and having 1-3 Years experience, you are perfectly aligned for this role."
+    }
+  },
+  {
+    "id": 6,
+    "conditions": {
+      "education_level": "Diploma",
+      "field_of_study": "Medicine & Health Sciences",
+      "exact_degree": "General Surgery",
+      "primary_interest": "Direct Care / Client Facing",
+      "experience": "3+ Years"
+    },
+    "recommendation": {
+      "career_specialization": "Assistant Attending Surgeon",
+      "reasoning": "Based on your Diploma in General Surgery, your interest in Direct Care / Client Facing, and having 3+ Years experience, you are perfectly aligned for this role."
+    }
+  },
+  {
+    "id": 7,
+    "conditions": {
+      "education_level": "Degree",
+      "field_of_study": "Medicine & Health Sciences",
+      "exact_degree": "General Surgery",
+      "primary_interest": "Research & Analysis",
+      "experience": "None"
+    },
+    "recommendation": {
+      "career_specialization": "Junior Clinical Research Surgeon",
+      "reasoning": "Based on your Degree in General Surgery, your interest in Research & Analysis, and having None experience, you are perfectly aligned for this role."
+    }
+  },
+  {
+    "id": 8,
+    "conditions": {
+      "education_level": "Degree",
+      "field_of_study": "Medicine & Health Sciences",
+      "exact_degree": "General Surgery",
+      "primary_interest": "Research & Analysis",
+      "experience": "1-3 Years"
+    },
+    "recommendation": {
+      "career_specialization": "Clinical Research Surgeon",
+      "reasoning": "Based on your Degree in General Surgery, your interest in Research & Analysis, and having 1-3 Years experience, you are perfectly aligned for this role."
+    }
+  },
+  {
+    "id": 9,
+    "conditions": {
+      "education_level": "Degree",
+      "field_of_study": "Medicine & Health Sciences",
+      "exact_degree": "General Surgery",
+      "primary_interest": "Research & Analysis",
+      "experience": "3+ Years"
+    },
+    "recommendation": {
+      "career_specialization": "Senior Clinical Research Surgeon",
+      "reasoning": "Based on your Degree in General Surgery, your interest in Research & Analysis, and having 3+ Years experience, you are perfectly aligned for this role."
+    }
+  },
+  {
+    "id": 10,
+    "conditions": {
+      "education_level": "Diploma",
+      "field_of_study": "Medicine & Health Sciences",
+      "exact_degree": "General Surgery",
+      "primary_interest": "Research & Analysis",
+      "experience": "None"
+    },
+    "recommendation": {
+      "career_specialization": "Junior Assistant Clinical Research Surgeon",
+      "reasoning": "Based on your Diploma in General Surgery, your interest in Research & Analysis, and having None experience, you are perfectly aligned for this role."
+    }
+  },
+  {
+    "id": 11,
+    "conditions": {
+      "education_level": "Diploma",
+      "field_of_study": "Medicine & Health Sciences",
+      "exact_degree": "General Surgery",
+      "primary_interest": "Research & Analysis",
+      "experience": "1-3 Years"
+    },
+    "recommendation": {
+      "career_specialization": "Assistant Clinical Research Surgeon",
+      "reasoning": "Based on your Diploma in General Surgery, your interest in Research & Analysis, and having 1-3 Years experience, you are perfectly aligned for this role."
+    }
+  },
+  {
+    "id": 12,
+    "conditions": {
+      "education_level": "Diploma",
+      "field_of_study": "Medicine & Health Sciences",
+      "exact_degree": "General Surgery",
+      "primary_interest": "Research & Analysis",
+      "experience": "3+ Years"
+    },
+    "recommendation": {
+      "career_specialization": "Assistant Clinical Research Surgeon",
+      "reasoning": "Based on your Diploma in General Surgery, your interest in Research & Analysis, and having 3+ Years experience, you are perfectly aligned for this role."
+    }
+  },
+  {
+    "id": 13,
+    "conditions": {
+      "education_level": "Degree",
+      "field_of_study": "Medicine & Health Sciences",
+      "exact_degree": "General Surgery",
+      "primary_interest": "Management & Leadership",
+      "experience": "None"
+    },
+    "recommendation": {
+      "career_specialization": "Junior Chief of Surgery",
+      "reasoning": "Based on your Degree in General Surgery, your interest in Management & Leadership, and having None experience, you are perfectly aligned for this role."
+    }
+  },
+  {
+    "id": 14,
+    "conditions": {
+      "education_level": "Degree",
+      "field_of_study": "Medicine & Health Sciences",
+      "exact_degree": "General Surgery",
+      "primary_interest": "Management & Leadership",
+      "experience": "1-3 Years"
+    },
+    "recommendation": {
+      "career_specialization": "Chief of Surgery",
+      "reasoning": "Based on your Degree in General Surgery, your interest in Management & Leadership, and having 1-3 Years experience, you are perfectly aligned for this role."
+    }
+  },
+  {
+    "id": 15,
+    "conditions": {
+      "education_level": "Degree",
+      "field_of_study": "Medicine & Health Sciences",
+      "exact_degree": "General Surgery",
+      "primary_interest": "Management & Leadership",
+      "experience": "3+ Years"
+    },
+    "recommendation": {
+      "career_specialization": "Senior Chief of Surgery",
+      "reasoning": "Based on your Degree in General Surgery, your interest in Management & Leadership, and having 3+ Years experience, you are perfectly aligned for this role."
+    }
+  },
+  {
+    "id": 16,
+    "conditions": {
+      "education_level": "Diploma",
+      "field_of_study": "Medicine & Health Sciences",
+      "exact_degree": "General Surgery",
+      "primary_interest": "Management & Leadership",
+      "experience": "None"
+    },
+    "recommendation": {
+      "career_specialization": "Junior Assistant Chief of Surgery",
+      "reasoning": "Based on your Diploma in General Surgery, your interest in Management & Leadership, and having None experience, you are perfectly aligned for this role."
+    }
+  },
+  {
+    "id": 17,
+    "conditions": {
+      "education_level": "Diploma",
+      "field_of_study": "Medicine & Health Sciences",
+      "exact_degree": "General Surgery",
+      "primary_interest": "Management & Leadership",
+      "experience": "1-3 Years"
+    },
+    "recommendation": {
+      "career_specialization": "Assistant Chief of Surgery",
+      "reasoning": "Based on your Diploma in General Surgery, your interest in Management & Leadership, and having 1-3 Years experience, you are perfectly aligned for this role."
+    }
+  },
+  {
+    "id": 18,
+    "conditions": {
+      "education_level": "Diploma",
+      "field_of_study": "Medicine & Health Sciences",
+      "exact_degree": "General Surgery",
+      "primary_interest": "Management & Leadership",
+      "experience": "3+ Years"
+    },
+    "recommendation": {
+      "career_specialization": "Assistant Chief of Surgery",
+      "reasoning": "Based on your Diploma in General Surgery, your interest in Management & Leadership, and having 3+ Years experience, you are perfectly aligned for this role."
+    }
+  },
+  {
+    "id": 19,
+    "conditions": {
+      "field_of_study": "Medicine & Health Sciences",
+      "exact_degree": "General Surgery"
+    },
+    "recommendation": {
+      "career_specialization": "General Surgery Specialist",
+      "reasoning": "With your background in General Surgery, you have a broad range of opportunities within the Medicine & Health Sciences sector."
+    }
+  },
+  {
+    "id": 20,
+    "conditions": {
+      "education_level": "Degree",
+      "field_of_study": "Medicine & Health Sciences",
+      "exact_degree": "Dentistry",
+      "primary_interest": "Direct Care / Client Facing",
+      "experience": "None"
+    },
+    "recommendation": {
+      "career_specialization": "Junior Orthodontist / General Dentist",
+      "reasoning": "Based on your Degree in Dentistry, your interest in Direct Care / Client Facing, and having None experience, you are perfectly aligned for this role."
+    }
+  },
+  {
+    "id": 21,
+    "conditions": {
+      "education_level": "Degree",
+      "field_of_study": "Medicine & Health Sciences",
+      "exact_degree": "Dentistry",
+      "primary_interest": "Direct Care / Client Facing",
+      "experience": "1-3 Years"
+    },
+    "recommendation": {
+      "career_specialization": "Orthodontist / General Dentist",
+      "reasoning": "Based on your Degree in Dentistry, your interest in Direct Care / Client Facing, and having 1-3 Years experience, you are perfectly aligned for this role."
+    }
+  },
+  {
+    "id": 22,
+    "conditions": {
+      "education_level": "Degree",
+      "field_of_study": "Medicine & Health Sciences",
+      "exact_degree": "Dentistry",
+      "primary_interest": "Direct Care / Client Facing",
+      "experience": "3+ Years"
+    },
+    "recommendation": {
+      "career_specialization": "Senior Orthodontist / General Dentist",
+      "reasoning": "Based on your Degree in Dentistry, your interest in Direct Care / Client Facing, and having 3+ Years experience, you are perfectly aligned for this role."
+    }
+  },
+  {
+    "id": 23,
+    "conditions": {
+      "education_level": "Diploma",
+      "field_of_study": "Medicine & Health Sciences",
+      "exact_degree": "Dentistry",
+      "primary_interest": "Direct Care / Client Facing",
+      "experience": "None"
+    },
+    "recommendation": {
+      "career_specialization": "Junior Assistant Orthodontist",
+      "reasoning": "Based on your Diploma in Dentistry, your interest in Direct Care / Client Facing, and having None experience, you are perfectly aligned for this role."
+    }
+  },
+  {
+    "id": 24,
+    "conditions": {
+      "education_level": "Diploma",
+      "field_of_study": "Medicine & Health Sciences",
+      "exact_degree": "Dentistry",
+      "primary_interest": "Direct Care / Client Facing",
+      "experience": "1-3 Years"
+    },
+    "recommendation": {
+      "career_specialization": "Assistant Orthodontist",
+      "reasoning": "Based on your Diploma in Dentistry, your interest in Direct Care / Client Facing, and having 1-3 Years experience, you are perfectly aligned for this role."
+    }
+  },
+  {
+    "id": 25,
+    "conditions": {
+      "education_level": "Diploma",
+      "field_of_study": "Medicine & Health Sciences",
+      "exact_degree": "Dentistry",
+      "primary_interest": "Direct Care / Client Facing",
+      "experience": "3+ Years"
+    },
+    "recommendation": {
+      "career_specialization": "Assistant Orthodontist",
+      "reasoning": "Based on your Diploma in Dentistry, your interest in Direct Care / Client Facing, and having 3+ Years experience, you are perfectly aligned for this role."
+    }
+  },
+  {
+    "id": 26,
+    "conditions": {
+      "education_level": "Degree",
+      "field_of_study": "Medicine & Health Sciences",
+      "exact_degree": "Dentistry",
+      "primary_interest": "Research & Analysis",
+      "experience": "None"
+    },
+    "recommendation": {
+      "career_specialization": "Junior Dental Materials Researcher",
+      "reasoning": "Based on your Degree in Dentistry, your interest in Research & Analysis, and having None experience, you are perfectly aligned for this role."
+    }
+  },
+  {
+    "id": 27,
+    "conditions": {
+      "education_level": "Degree",
+      "field_of_study": "Medicine & Health Sciences",
+      "exact_degree": "Dentistry",
+      "primary_interest": "Research & Analysis",
+      "experience": "1-3 Years"
+    },
+    "recommendation": {
+      "career_specialization": "Dental Materials Researcher",
+      "reasoning": "Based on your Degree in Dentistry, your interest in Research & Analysis, and having 1-3 Years experience, you are perfectly aligned for this role."
+    }
+  },
+  {
+    "id": 28,
+    "conditions": {
+      "education_level": "Degree",
+      "field_of_study": "Medicine & Health Sciences",
+      "exact_degree": "Dentistry",
+      "primary_interest": "Research & Analysis",
+      "experience": "3+ Years"
+    },
+    "recommendation": {
+      "career_specialization": "Senior Dental Materials Researcher",
+      "reasoning": "Based on your Degree in Dentistry, your interest in Research & Analysis, and having 3+ Years experience, you are perfectly aligned for this role."
+    }
+  },
+  {
+    "id": 29,
+    "conditions": {
+      "education_level": "Diploma",
+      "field_of_study": "Medicine & Health Sciences",
+      "exact_degree": "Dentistry",
+      "primary_interest": "Research & Analysis",
+      "experience": "None"
+    },
+    "recommendation": {
+      "career_specialization": "Junior Assistant Dental Materials Researcher",
+      "reasoning": "Based on your Diploma in Dentistry, your interest in Research & Analysis, and having None experience, you are perfectly aligned for this role."
+    }
+  },
+  {
+    "id": 30,
+    "conditions": {
+      "education_level": "Diploma",
+      "field_of_study": "Medicine & Health Sciences",
+      "exact_degree": "Dentistry",
+      "primary_interest": "Research & Analysis",
+      "experience": "1-3 Years"
+    },
+    "recommendation": {
+      "career_specialization": "Assistant Dental Materials Researcher",
+      "reasoning": "Based on your Diploma in Dentistry, your interest in Research & Analysis, and having 1-3 Years experience, you are perfectly aligned for this role."
+    }
+  },
+  {
+    "id": 31,
+    "conditions": {
+      "education_level": "Diploma",
+      "field_of_study": "Medicine & Health Sciences",
+      "exact_degree": "Dentistry",
+      "primary_interest": "Research & Analysis",
+      "experience": "3+ Years"
+    },
+    "recommendation": {
+      "career_specialization": "Assistant Dental Materials Researcher",
+      "reasoning": "Based on your Diploma in Dentistry, your interest in Research & Analysis, and having 3+ Years experience, you are perfectly aligned for this role."
+    }
+  },
+  {
+    "id": 32,
+    "conditions": {
+      "education_level": "Degree",
+      "field_of_study": "Medicine & Health Sciences",
+      "exact_degree": "Dentistry",
+      "primary_interest": "Management & Leadership",
+      "experience": "None"
+    },
+    "recommendation": {
+      "career_specialization": "Junior Dental Clinic Director",
+      "reasoning": "Based on your Degree in Dentistry, your interest in Management & Leadership, and having None experience, you are perfectly aligned for this role."
+    }
+  },
+  {
+    "id": 33,
+    "conditions": {
+      "education_level": "Degree",
+      "field_of_study": "Medicine & Health Sciences",
+      "exact_degree": "Dentistry",
+      "primary_interest": "Management & Leadership",
+      "experience": "1-3 Years"
+    },
+    "recommendation": {
+      "career_specialization": "Dental Clinic Director",
+      "reasoning": "Based on your Degree in Dentistry, your interest in Management & Leadership, and having 1-3 Years experience, you are perfectly aligned for this role."
+    }
+  },
+  {
+    "id": 34,
+    "conditions": {
+      "education_level": "Degree",
+      "field_of_study": "Medicine & Health Sciences",
+      "exact_degree": "Dentistry",
+      "primary_interest": "Management & Leadership",
+      "experience": "3+ Years"
+    },
+    "recommendation": {
+      "career_specialization": "Senior Dental Clinic Director",
+      "reasoning": "Based on your Degree in Dentistry, your interest in Management & Leadership, and having 3+ Years experience, you are perfectly aligned for this role."
+    }
+  },
+  {
+    "id": 35,
+    "conditions": {
+      "education_level": "Diploma",
+      "field_of_study": "Medicine & Health Sciences",
+      "exact_degree": "Dentistry",
+      "primary_interest": "Management & Leadership",
+      "experience": "None"
+    },
+    "recommendation": {
+      "career_specialization": "Junior Assistant Dental Clinic Director",
+      "reasoning": "Based on your Diploma in Dentistry, your interest in Management & Leadership, and having None experience, you are perfectly aligned for this role."
+    }
+  },
+  {
+    "id": 36,
+    "conditions": {
+      "education_level": "Diploma",
+      "field_of_study": "Medicine & Health Sciences",
+      "exact_degree": "Dentistry",
+      "primary_interest": "Management & Leadership",
+      "experience": "1-3 Years"
+    },
+    "recommendation": {
+      "career_specialization": "Assistant Dental Clinic Director",
+      "reasoning": "Based on your Diploma in Dentistry, your interest in Management & Leadership, and having 1-3 Years experience, you are perfectly aligned for this role."
+    }
+  },
+  {
+    "id": 37,
+    "conditions": {
+      "education_level": "Diploma",
+      "field_of_study": "Medicine & Health Sciences",
+      "exact_degree": "Dentistry",
+      "primary_interest": "Management & Leadership",
+      "experience": "3+ Years"
+    },
+    "recommendation": {
+      "career_specialization": "Assistant Dental Clinic Director",
+      "reasoning": "Based on your Diploma in Dentistry, your interest in Management & Leadership, and having 3+ Years experience, you are perfectly aligned for this role."
+    }
+  },
+  {
+    "id": 38,
+    "conditions": {
+      "field_of_study": "Medicine & Health Sciences",
+      "exact_degree": "Dentistry"
+    },
+    "recommendation": {
+      "career_specialization": "Dentistry Specialist",
+      "reasoning": "With your background in Dentistry, you have a broad range of opportunities within the Medicine & Health Sciences sector."
+    }
+  },
+  {
+    "id": 39,
+    "conditions": {
+      "education_level": "Degree",
+      "field_of_study": "Medicine & Health Sciences",
+      "exact_degree": "Nursing",
+      "primary_interest": "Direct Care / Client Facing",
+      "experience": "None"
+    },
+    "recommendation": {
+      "career_specialization": "Junior Registered Nurse (RN) / Practitioner",
+      "reasoning": "Based on your Degree in Nursing, your interest in Direct Care / Client Facing, and having None experience, you are perfectly aligned for this role."
+    }
+  },
+  {
+    "id": 40,
+    "conditions": {
+      "education_level": "Degree",
+      "field_of_study": "Medicine & Health Sciences",
+      "exact_degree": "Nursing",
+      "primary_interest": "Direct Care / Client Facing",
+      "experience": "1-3 Years"
+    },
+    "recommendation": {
+      "career_specialization": "Registered Nurse (RN) / Practitioner",
+      "reasoning": "Based on your Degree in Nursing, your interest in Direct Care / Client Facing, and having 1-3 Years experience, you are perfectly aligned for this role."
+    }
+  },
+  {
+    "id": 41,
+    "conditions": {
+      "education_level": "Degree",
+      "field_of_study": "Medicine & Health Sciences",
+      "exact_degree": "Nursing",
+      "primary_interest": "Direct Care / Client Facing",
+      "experience": "3+ Years"
+    },
+    "recommendation": {
+      "career_specialization": "Senior Registered Nurse (RN) / Practitioner",
+      "reasoning": "Based on your Degree in Nursing, your interest in Direct Care / Client Facing, and having 3+ Years experience, you are perfectly aligned for this role."
+    }
+  },
+  {
+    "id": 42,
+    "conditions": {
+      "education_level": "Diploma",
+      "field_of_study": "Medicine & Health Sciences",
+      "exact_degree": "Nursing",
+      "primary_interest": "Direct Care / Client Facing",
+      "experience": "None"
+    },
+    "recommendation": {
+      "career_specialization": "Junior Assistant Registered Nurse (RN)",
+      "reasoning": "Based on your Diploma in Nursing, your interest in Direct Care / Client Facing, and having None experience, you are perfectly aligned for this role."
+    }
+  },
+  {
+    "id": 43,
+    "conditions": {
+      "education_level": "Diploma",
+      "field_of_study": "Medicine & Health Sciences",
+      "exact_degree": "Nursing",
+      "primary_interest": "Direct Care / Client Facing",
+      "experience": "1-3 Years"
+    },
+    "recommendation": {
+      "career_specialization": "Assistant Registered Nurse (RN)",
+      "reasoning": "Based on your Diploma in Nursing, your interest in Direct Care / Client Facing, and having 1-3 Years experience, you are perfectly aligned for this role."
+    }
+  },
+  {
+    "id": 44,
+    "conditions": {
+      "education_level": "Diploma",
+      "field_of_study": "Medicine & Health Sciences",
+      "exact_degree": "Nursing",
+      "primary_interest": "Direct Care / Client Facing",
+      "experience": "3+ Years"
+    },
+    "recommendation": {
+      "career_specialization": "Assistant Registered Nurse (RN)",
+      "reasoning": "Based on your Diploma in Nursing, your interest in Direct Care / Client Facing, and having 3+ Years experience, you are perfectly aligned for this role."
+    }
+  },
+  {
+    "id": 45,
+    "conditions": {
+      "education_level": "Degree",
+      "field_of_study": "Medicine & Health Sciences",
+      "exact_degree": "Nursing",
+      "primary_interest": "Management & Leadership",
+      "experience": "None"
+    },
+    "recommendation": {
+      "career_specialization": "Junior Charge Nurse / Ward Manager",
+      "reasoning": "Based on your Degree in Nursing, your interest in Management & Leadership, and having None experience, you are perfectly aligned for this role."
+    }
+  },
+  {
+    "id": 46,
+    "conditions": {
+      "education_level": "Degree",
+      "field_of_study": "Medicine & Health Sciences",
+      "exact_degree": "Nursing",
+      "primary_interest": "Management & Leadership",
+      "experience": "1-3 Years"
+    },
+    "recommendation": {
+      "career_specialization": "Charge Nurse / Ward Manager",
+      "reasoning": "Based on your Degree in Nursing, your interest in Management & Leadership, and having 1-3 Years experience, you are perfectly aligned for this role."
+    }
+  },
+  {
+    "id": 47,
+    "conditions": {
+      "education_level": "Degree",
+      "field_of_study": "Medicine & Health Sciences",
+      "exact_degree": "Nursing",
+      "primary_interest": "Management & Leadership",
+      "experience": "3+ Years"
+    },
+    "recommendation": {
+      "career_specialization": "Senior Charge Nurse / Ward Manager",
+      "reasoning": "Based on your Degree in Nursing, your interest in Management & Leadership, and having 3+ Years experience, you are perfectly aligned for this role."
+    }
+  },
+  {
+    "id": 48,
+    "conditions": {
+      "education_level": "Diploma",
+      "field_of_study": "Medicine & Health Sciences",
+      "exact_degree": "Nursing",
+      "primary_interest": "Management & Leadership",
+      "experience": "None"
+    },
+    "recommendation": {
+      "career_specialization": "Junior Assistant Charge Nurse",
+      "reasoning": "Based on your Diploma in Nursing, your interest in Management & Leadership, and having None experience, you are perfectly aligned for this role."
+    }
+  },
+  {
+    "id": 49,
+    "conditions": {
+      "education_level": "Diploma",
+      "field_of_study": "Medicine & Health Sciences",
+      "exact_degree": "Nursing",
+      "primary_interest": "Management & Leadership",
+      "experience": "1-3 Years"
+    },
+    "recommendation": {
+      "career_specialization": "Assistant Charge Nurse",
+      "reasoning": "Based on your Diploma in Nursing, your interest in Management & Leadership, and having 1-3 Years experience, you are perfectly aligned for this role."
+    }
+  },
+  {
+    "id": 50,
+    "conditions": {
+      "education_level": "Diploma",
+      "field_of_study": "Medicine & Health Sciences",
+      "exact_degree": "Nursing",
+      "primary_interest": "Management & Leadership",
+      "experience": "3+ Years"
+    },
+    "recommendation": {
+      "career_specialization": "Assistant Charge Nurse",
+      "reasoning": "Based on your Diploma in Nursing, your interest in Management & Leadership, and having 3+ Years experience, you are perfectly aligned for this role."
+    }
+  },
+  {
+    "id": 51,
+    "conditions": {
+      "field_of_study": "Medicine & Health Sciences",
+      "exact_degree": "Nursing"
+    },
+    "recommendation": {
+      "career_specialization": "Nursing Specialist",
+      "reasoning": "With your background in Nursing, you have a broad range of opportunities within the Medicine & Health Sciences sector."
+    }
+  },
+  {
+    "id": 52,
+    "conditions": {
+      "education_level": "Degree",
+      "field_of_study": "Medicine & Health Sciences",
+      "exact_degree": "Pharmacy",
+      "primary_interest": "Direct Care / Client Facing",
+      "experience": "None"
+    },
+    "recommendation": {
+      "career_specialization": "Junior Clinical Pharmacist",
+      "reasoning": "Based on your Degree in Pharmacy, your interest in Direct Care / Client Facing, and having None experience, you are perfectly aligned for this role."
+    }
+  },
+  {
+    "id": 53,
+    "conditions": {
+      "education_level": "Degree",
+      "field_of_study": "Medicine & Health Sciences",
+      "exact_degree": "Pharmacy",
+      "primary_interest": "Direct Care / Client Facing",
+      "experience": "1-3 Years"
+    },
+    "recommendation": {
+      "career_specialization": "Clinical Pharmacist",
+      "reasoning": "Based on your Degree in Pharmacy, your interest in Direct Care / Client Facing, and having 1-3 Years experience, you are perfectly aligned for this role."
+    }
+  },
+  {
+    "id": 54,
+    "conditions": {
+      "education_level": "Degree",
+      "field_of_study": "Medicine & Health Sciences",
+      "exact_degree": "Pharmacy",
+      "primary_interest": "Direct Care / Client Facing",
+      "experience": "3+ Years"
+    },
+    "recommendation": {
+      "career_specialization": "Senior Clinical Pharmacist",
+      "reasoning": "Based on your Degree in Pharmacy, your interest in Direct Care / Client Facing, and having 3+ Years experience, you are perfectly aligned for this role."
+    }
+  },
+  {
+    "id": 55,
+    "conditions": {
+      "education_level": "Diploma",
+      "field_of_study": "Medicine & Health Sciences",
+      "exact_degree": "Pharmacy",
+      "primary_interest": "Direct Care / Client Facing",
+      "experience": "None"
+    },
+    "recommendation": {
+      "career_specialization": "Junior Assistant Clinical Pharmacist",
+      "reasoning": "Based on your Diploma in Pharmacy, your interest in Direct Care / Client Facing, and having None experience, you are perfectly aligned for this role."
+    }
+  },
+  {
+    "id": 56,
+    "conditions": {
+      "education_level": "Diploma",
+      "field_of_study": "Medicine & Health Sciences",
+      "exact_degree": "Pharmacy",
+      "primary_interest": "Direct Care / Client Facing",
+      "experience": "1-3 Years"
+    },
+    "recommendation": {
+      "career_specialization": "Assistant Clinical Pharmacist",
+      "reasoning": "Based on your Diploma in Pharmacy, your interest in Direct Care / Client Facing, and having 1-3 Years experience, you are perfectly aligned for this role."
+    }
+  },
+  {
+    "id": 57,
+    "conditions": {
+      "education_level": "Diploma",
+      "field_of_study": "Medicine & Health Sciences",
+      "exact_degree": "Pharmacy",
+      "primary_interest": "Direct Care / Client Facing",
+      "experience": "3+ Years"
+    },
+    "recommendation": {
+      "career_specialization": "Assistant Clinical Pharmacist",
+      "reasoning": "Based on your Diploma in Pharmacy, your interest in Direct Care / Client Facing, and having 3+ Years experience, you are perfectly aligned for this role."
+    }
+  },
+  {
+    "id": 58,
+    "conditions": {
+      "education_level": "Degree",
+      "field_of_study": "Medicine & Health Sciences",
+      "exact_degree": "Pharmacy",
+      "primary_interest": "Research & Analysis",
+      "experience": "None"
+    },
+    "recommendation": {
+      "career_specialization": "Junior Pharmaceutical R&D Scientist",
+      "reasoning": "Based on your Degree in Pharmacy, your interest in Research & Analysis, and having None experience, you are perfectly aligned for this role."
+    }
+  },
+  {
+    "id": 59,
+    "conditions": {
+      "education_level": "Degree",
+      "field_of_study": "Medicine & Health Sciences",
+      "exact_degree": "Pharmacy",
+      "primary_interest": "Research & Analysis",
+      "experience": "1-3 Years"
+    },
+    "recommendation": {
+      "career_specialization": "Pharmaceutical R&D Scientist",
+      "reasoning": "Based on your Degree in Pharmacy, your interest in Research & Analysis, and having 1-3 Years experience, you are perfectly aligned for this role."
+    }
+  },
+  {
+    "id": 60,
+    "conditions": {
+      "education_level": "Degree",
+      "field_of_study": "Medicine & Health Sciences",
+      "exact_degree": "Pharmacy",
+      "primary_interest": "Research & Analysis",
+      "experience": "3+ Years"
+    },
+    "recommendation": {
+      "career_specialization": "Senior Pharmaceutical R&D Scientist",
+      "reasoning": "Based on your Degree in Pharmacy, your interest in Research & Analysis, and having 3+ Years experience, you are perfectly aligned for this role."
+    }
+  },
+  {
+    "id": 61,
+    "conditions": {
+      "education_level": "Diploma",
+      "field_of_study": "Medicine & Health Sciences",
+      "exact_degree": "Pharmacy",
+      "primary_interest": "Research & Analysis",
+      "experience": "None"
+    },
+    "recommendation": {
+      "career_specialization": "Junior Assistant Pharmaceutical R&D Scientist",
+      "reasoning": "Based on your Diploma in Pharmacy, your interest in Research & Analysis, and having None experience, you are perfectly aligned for this role."
+    }
+  },
+  {
+    "id": 62,
+    "conditions": {
+      "education_level": "Diploma",
+      "field_of_study": "Medicine & Health Sciences",
+      "exact_degree": "Pharmacy",
+      "primary_interest": "Research & Analysis",
+      "experience": "1-3 Years"
+    },
+    "recommendation": {
+      "career_specialization": "Assistant Pharmaceutical R&D Scientist",
+      "reasoning": "Based on your Diploma in Pharmacy, your interest in Research & Analysis, and having 1-3 Years experience, you are perfectly aligned for this role."
+    }
+  },
+  {
+    "id": 63,
+    "conditions": {
+      "education_level": "Diploma",
+      "field_of_study": "Medicine & Health Sciences",
+      "exact_degree": "Pharmacy",
+      "primary_interest": "Research & Analysis",
+      "experience": "3+ Years"
+    },
+    "recommendation": {
+      "career_specialization": "Assistant Pharmaceutical R&D Scientist",
+      "reasoning": "Based on your Diploma in Pharmacy, your interest in Research & Analysis, and having 3+ Years experience, you are perfectly aligned for this role."
+    }
+  },
+  {
+    "id": 64,
+    "conditions": {
+      "field_of_study": "Medicine & Health Sciences",
+      "exact_degree": "Pharmacy"
+    },
+    "recommendation": {
+      "career_specialization": "Pharmacy Specialist",
+      "reasoning": "With your background in Pharmacy, you have a broad range of opportunities within the Medicine & Health Sciences sector."
+    }
+  },
+  {
+    "id": 65,
+    "conditions": {
+      "education_level": "Degree",
+      "field_of_study": "Medicine & Health Sciences",
+      "exact_degree": "Optometry",
+      "primary_interest": "Direct Care / Client Facing",
+      "experience": "None"
+    },
+    "recommendation": {
+      "career_specialization": "Junior Optometrist",
+      "reasoning": "Based on your Degree in Optometry, your interest in Direct Care / Client Facing, and having None experience, you are perfectly aligned for this role."
+    }
+  },
+  {
+    "id": 66,
+    "conditions": {
+      "education_level": "Degree",
+      "field_of_study": "Medicine & Health Sciences",
+      "exact_degree": "Optometry",
+      "primary_interest": "Direct Care / Client Facing",
+      "experience": "1-3 Years"
+    },
+    "recommendation": {
+      "career_specialization": "Optometrist",
+      "reasoning": "Based on your Degree in Optometry, your interest in Direct Care / Client Facing, and having 1-3 Years experience, you are perfectly aligned for this role."
+    }
+  },
+  {
+    "id": 67,
+    "conditions": {
+      "education_level": "Degree",
+      "field_of_study": "Medicine & Health Sciences",
+      "exact_degree": "Optometry",
+      "primary_interest": "Direct Care / Client Facing",
+      "experience": "3+ Years"
+    },
+    "recommendation": {
+      "career_specialization": "Senior Optometrist",
+      "reasoning": "Based on your Degree in Optometry, your interest in Direct Care / Client Facing, and having 3+ Years experience, you are perfectly aligned for this role."
+    }
+  },
+  {
+    "id": 68,
+    "conditions": {
+      "education_level": "Diploma",
+      "field_of_study": "Medicine & Health Sciences",
+      "exact_degree": "Optometry",
+      "primary_interest": "Direct Care / Client Facing",
+      "experience": "None"
+    },
+    "recommendation": {
+      "career_specialization": "Junior Assistant Optometrist",
+      "reasoning": "Based on your Diploma in Optometry, your interest in Direct Care / Client Facing, and having None experience, you are perfectly aligned for this role."
+    }
+  },
+  {
+    "id": 69,
+    "conditions": {
+      "education_level": "Diploma",
+      "field_of_study": "Medicine & Health Sciences",
+      "exact_degree": "Optometry",
+      "primary_interest": "Direct Care / Client Facing",
+      "experience": "1-3 Years"
+    },
+    "recommendation": {
+      "career_specialization": "Assistant Optometrist",
+      "reasoning": "Based on your Diploma in Optometry, your interest in Direct Care / Client Facing, and having 1-3 Years experience, you are perfectly aligned for this role."
+    }
+  },
+  {
+    "id": 70,
+    "conditions": {
+      "education_level": "Diploma",
+      "field_of_study": "Medicine & Health Sciences",
+      "exact_degree": "Optometry",
+      "primary_interest": "Direct Care / Client Facing",
+      "experience": "3+ Years"
+    },
+    "recommendation": {
+      "career_specialization": "Assistant Optometrist",
+      "reasoning": "Based on your Diploma in Optometry, your interest in Direct Care / Client Facing, and having 3+ Years experience, you are perfectly aligned for this role."
+    }
+  },
+  {
+    "id": 71,
+    "conditions": {
+      "education_level": "Degree",
+      "field_of_study": "Medicine & Health Sciences",
+      "exact_degree": "Optometry",
+      "primary_interest": "Research & Analysis",
+      "experience": "None"
+    },
+    "recommendation": {
+      "career_specialization": "Junior Vision Scientist",
+      "reasoning": "Based on your Degree in Optometry, your interest in Research & Analysis, and having None experience, you are perfectly aligned for this role."
+    }
+  },
+  {
+    "id": 72,
+    "conditions": {
+      "education_level": "Degree",
+      "field_of_study": "Medicine & Health Sciences",
+      "exact_degree": "Optometry",
+      "primary_interest": "Research & Analysis",
+      "experience": "1-3 Years"
+    },
+    "recommendation": {
+      "career_specialization": "Vision Scientist",
+      "reasoning": "Based on your Degree in Optometry, your interest in Research & Analysis, and having 1-3 Years experience, you are perfectly aligned for this role."
+    }
+  },
+  {
+    "id": 73,
+    "conditions": {
+      "education_level": "Degree",
+      "field_of_study": "Medicine & Health Sciences",
+      "exact_degree": "Optometry",
+      "primary_interest": "Research & Analysis",
+      "experience": "3+ Years"
+    },
+    "recommendation": {
+      "career_specialization": "Senior Vision Scientist",
+      "reasoning": "Based on your Degree in Optometry, your interest in Research & Analysis, and having 3+ Years experience, you are perfectly aligned for this role."
+    }
+  },
+  {
+    "id": 74,
+    "conditions": {
+      "education_level": "Diploma",
+      "field_of_study": "Medicine & Health Sciences",
+      "exact_degree": "Optometry",
+      "primary_interest": "Research & Analysis",
+      "experience": "None"
+    },
+    "recommendation": {
+      "career_specialization": "Junior Assistant Vision Scientist",
+      "reasoning": "Based on your Diploma in Optometry, your interest in Research & Analysis, and having None experience, you are perfectly aligned for this role."
+    }
+  },
+  {
+    "id": 75,
+    "conditions": {
+      "education_level": "Diploma",
+      "field_of_study": "Medicine & Health Sciences",
+      "exact_degree": "Optometry",
+      "primary_interest": "Research & Analysis",
+      "experience": "1-3 Years"
+    },
+    "recommendation": {
+      "career_specialization": "Assistant Vision Scientist",
+      "reasoning": "Based on your Diploma in Optometry, your interest in Research & Analysis, and having 1-3 Years experience, you are perfectly aligned for this role."
+    }
+  },
+  {
+    "id": 76,
+    "conditions": {
+      "education_level": "Diploma",
+      "field_of_study": "Medicine & Health Sciences",
+      "exact_degree": "Optometry",
+      "primary_interest": "Research & Analysis",
+      "experience": "3+ Years"
+    },
+    "recommendation": {
+      "career_specialization": "Assistant Vision Scientist",
+      "reasoning": "Based on your Diploma in Optometry, your interest in Research & Analysis, and having 3+ Years experience, you are perfectly aligned for this role."
+    }
+  },
+  {
+    "id": 77,
+    "conditions": {
+      "field_of_study": "Medicine & Health Sciences",
+      "exact_degree": "Optometry"
+    },
+    "recommendation": {
+      "career_specialization": "Optometry Specialist",
+      "reasoning": "With your background in Optometry, you have a broad range of opportunities within the Medicine & Health Sciences sector."
+    }
+  },
+  {
+    "id": 78,
+    "conditions": {
+      "education_level": "Degree",
+      "field_of_study": "Business & Economics",
+      "exact_degree": "Finance & Accounting",
+      "primary_interest": "Research & Analysis",
+      "experience": "None"
+    },
+    "recommendation": {
+      "career_specialization": "Junior Financial Analyst / Actuary",
+      "reasoning": "Based on your Degree in Finance & Accounting, your interest in Research & Analysis, and having None experience, you are perfectly aligned for this role."
+    }
+  },
+  {
+    "id": 79,
+    "conditions": {
+      "education_level": "Degree",
+      "field_of_study": "Business & Economics",
+      "exact_degree": "Finance & Accounting",
+      "primary_interest": "Research & Analysis",
+      "experience": "1-3 Years"
+    },
+    "recommendation": {
+      "career_specialization": "Financial Analyst / Actuary",
+      "reasoning": "Based on your Degree in Finance & Accounting, your interest in Research & Analysis, and having 1-3 Years experience, you are perfectly aligned for this role."
+    }
+  },
+  {
+    "id": 80,
+    "conditions": {
+      "education_level": "Degree",
+      "field_of_study": "Business & Economics",
+      "exact_degree": "Finance & Accounting",
+      "primary_interest": "Research & Analysis",
+      "experience": "3+ Years"
+    },
+    "recommendation": {
+      "career_specialization": "Senior Financial Analyst / Actuary",
+      "reasoning": "Based on your Degree in Finance & Accounting, your interest in Research & Analysis, and having 3+ Years experience, you are perfectly aligned for this role."
+    }
+  },
+  {
+    "id": 81,
+    "conditions": {
+      "education_level": "Diploma",
+      "field_of_study": "Business & Economics",
+      "exact_degree": "Finance & Accounting",
+      "primary_interest": "Research & Analysis",
+      "experience": "None"
+    },
+    "recommendation": {
+      "career_specialization": "Junior Assistant Financial Analyst",
+      "reasoning": "Based on your Diploma in Finance & Accounting, your interest in Research & Analysis, and having None experience, you are perfectly aligned for this role."
+    }
+  },
+  {
+    "id": 82,
+    "conditions": {
+      "education_level": "Diploma",
+      "field_of_study": "Business & Economics",
+      "exact_degree": "Finance & Accounting",
+      "primary_interest": "Research & Analysis",
+      "experience": "1-3 Years"
+    },
+    "recommendation": {
+      "career_specialization": "Assistant Financial Analyst",
+      "reasoning": "Based on your Diploma in Finance & Accounting, your interest in Research & Analysis, and having 1-3 Years experience, you are perfectly aligned for this role."
+    }
+  },
+  {
+    "id": 83,
+    "conditions": {
+      "education_level": "Diploma",
+      "field_of_study": "Business & Economics",
+      "exact_degree": "Finance & Accounting",
+      "primary_interest": "Research & Analysis",
+      "experience": "3+ Years"
+    },
+    "recommendation": {
+      "career_specialization": "Assistant Financial Analyst",
+      "reasoning": "Based on your Diploma in Finance & Accounting, your interest in Research & Analysis, and having 3+ Years experience, you are perfectly aligned for this role."
+    }
+  },
+  {
+    "id": 84,
+    "conditions": {
+      "education_level": "Degree",
+      "field_of_study": "Business & Economics",
+      "exact_degree": "Finance & Accounting",
+      "primary_interest": "Management & Leadership",
+      "experience": "None"
+    },
+    "recommendation": {
+      "career_specialization": "Junior Chief Financial Officer (CFO)",
+      "reasoning": "Based on your Degree in Finance & Accounting, your interest in Management & Leadership, and having None experience, you are perfectly aligned for this role."
+    }
+  },
+  {
+    "id": 85,
+    "conditions": {
+      "education_level": "Degree",
+      "field_of_study": "Business & Economics",
+      "exact_degree": "Finance & Accounting",
+      "primary_interest": "Management & Leadership",
+      "experience": "1-3 Years"
+    },
+    "recommendation": {
+      "career_specialization": "Chief Financial Officer (CFO)",
+      "reasoning": "Based on your Degree in Finance & Accounting, your interest in Management & Leadership, and having 1-3 Years experience, you are perfectly aligned for this role."
+    }
+  },
+  {
+    "id": 86,
+    "conditions": {
+      "education_level": "Degree",
+      "field_of_study": "Business & Economics",
+      "exact_degree": "Finance & Accounting",
+      "primary_interest": "Management & Leadership",
+      "experience": "3+ Years"
+    },
+    "recommendation": {
+      "career_specialization": "Senior Chief Financial Officer (CFO)",
+      "reasoning": "Based on your Degree in Finance & Accounting, your interest in Management & Leadership, and having 3+ Years experience, you are perfectly aligned for this role."
+    }
+  },
+  {
+    "id": 87,
+    "conditions": {
+      "education_level": "Diploma",
+      "field_of_study": "Business & Economics",
+      "exact_degree": "Finance & Accounting",
+      "primary_interest": "Management & Leadership",
+      "experience": "None"
+    },
+    "recommendation": {
+      "career_specialization": "Junior Assistant Chief Financial Officer (CFO)",
+      "reasoning": "Based on your Diploma in Finance & Accounting, your interest in Management & Leadership, and having None experience, you are perfectly aligned for this role."
+    }
+  },
+  {
+    "id": 88,
+    "conditions": {
+      "education_level": "Diploma",
+      "field_of_study": "Business & Economics",
+      "exact_degree": "Finance & Accounting",
+      "primary_interest": "Management & Leadership",
+      "experience": "1-3 Years"
+    },
+    "recommendation": {
+      "career_specialization": "Assistant Chief Financial Officer (CFO)",
+      "reasoning": "Based on your Diploma in Finance & Accounting, your interest in Management & Leadership, and having 1-3 Years experience, you are perfectly aligned for this role."
+    }
+  },
+  {
+    "id": 89,
+    "conditions": {
+      "education_level": "Diploma",
+      "field_of_study": "Business & Economics",
+      "exact_degree": "Finance & Accounting",
+      "primary_interest": "Management & Leadership",
+      "experience": "3+ Years"
+    },
+    "recommendation": {
+      "career_specialization": "Assistant Chief Financial Officer (CFO)",
+      "reasoning": "Based on your Diploma in Finance & Accounting, your interest in Management & Leadership, and having 3+ Years experience, you are perfectly aligned for this role."
+    }
+  },
+  {
+    "id": 90,
+    "conditions": {
+      "field_of_study": "Business & Economics",
+      "exact_degree": "Finance & Accounting"
+    },
+    "recommendation": {
+      "career_specialization": "Finance & Accounting Specialist",
+      "reasoning": "With your background in Finance & Accounting, you have a broad range of opportunities within the Business & Economics sector."
+    }
+  },
+  {
+    "id": 91,
+    "conditions": {
+      "education_level": "Degree",
+      "field_of_study": "Business & Economics",
+      "exact_degree": "Marketing",
+      "primary_interest": "Direct Care / Client Facing",
+      "experience": "None"
+    },
+    "recommendation": {
+      "career_specialization": "Junior Public Relations Manager",
+      "reasoning": "Based on your Degree in Marketing, your interest in Direct Care / Client Facing, and having None experience, you are perfectly aligned for this role."
+    }
+  },
+  {
+    "id": 92,
+    "conditions": {
+      "education_level": "Degree",
+      "field_of_study": "Business & Economics",
+      "exact_degree": "Marketing",
+      "primary_interest": "Direct Care / Client Facing",
+      "experience": "1-3 Years"
+    },
+    "recommendation": {
+      "career_specialization": "Public Relations Manager",
+      "reasoning": "Based on your Degree in Marketing, your interest in Direct Care / Client Facing, and having 1-3 Years experience, you are perfectly aligned for this role."
+    }
+  },
+  {
+    "id": 93,
+    "conditions": {
+      "education_level": "Degree",
+      "field_of_study": "Business & Economics",
+      "exact_degree": "Marketing",
+      "primary_interest": "Direct Care / Client Facing",
+      "experience": "3+ Years"
+    },
+    "recommendation": {
+      "career_specialization": "Senior Public Relations Manager",
+      "reasoning": "Based on your Degree in Marketing, your interest in Direct Care / Client Facing, and having 3+ Years experience, you are perfectly aligned for this role."
+    }
+  },
+  {
+    "id": 94,
+    "conditions": {
+      "education_level": "Diploma",
+      "field_of_study": "Business & Economics",
+      "exact_degree": "Marketing",
+      "primary_interest": "Direct Care / Client Facing",
+      "experience": "None"
+    },
+    "recommendation": {
+      "career_specialization": "Junior Assistant Public Relations Manager",
+      "reasoning": "Based on your Diploma in Marketing, your interest in Direct Care / Client Facing, and having None experience, you are perfectly aligned for this role."
+    }
+  },
+  {
+    "id": 95,
+    "conditions": {
+      "education_level": "Diploma",
+      "field_of_study": "Business & Economics",
+      "exact_degree": "Marketing",
+      "primary_interest": "Direct Care / Client Facing",
+      "experience": "1-3 Years"
+    },
+    "recommendation": {
+      "career_specialization": "Assistant Public Relations Manager",
+      "reasoning": "Based on your Diploma in Marketing, your interest in Direct Care / Client Facing, and having 1-3 Years experience, you are perfectly aligned for this role."
+    }
+  },
+  {
+    "id": 96,
+    "conditions": {
+      "education_level": "Diploma",
+      "field_of_study": "Business & Economics",
+      "exact_degree": "Marketing",
+      "primary_interest": "Direct Care / Client Facing",
+      "experience": "3+ Years"
+    },
+    "recommendation": {
+      "career_specialization": "Assistant Public Relations Manager",
+      "reasoning": "Based on your Diploma in Marketing, your interest in Direct Care / Client Facing, and having 3+ Years experience, you are perfectly aligned for this role."
+    }
+  },
+  {
+    "id": 97,
+    "conditions": {
+      "education_level": "Degree",
+      "field_of_study": "Business & Economics",
+      "exact_degree": "Marketing",
+      "primary_interest": "Research & Analysis",
+      "experience": "None"
+    },
+    "recommendation": {
+      "career_specialization": "Junior Market Research Analyst",
+      "reasoning": "Based on your Degree in Marketing, your interest in Research & Analysis, and having None experience, you are perfectly aligned for this role."
+    }
+  },
+  {
+    "id": 98,
+    "conditions": {
+      "education_level": "Degree",
+      "field_of_study": "Business & Economics",
+      "exact_degree": "Marketing",
+      "primary_interest": "Research & Analysis",
+      "experience": "1-3 Years"
+    },
+    "recommendation": {
+      "career_specialization": "Market Research Analyst",
+      "reasoning": "Based on your Degree in Marketing, your interest in Research & Analysis, and having 1-3 Years experience, you are perfectly aligned for this role."
+    }
+  },
+  {
+    "id": 99,
+    "conditions": {
+      "education_level": "Degree",
+      "field_of_study": "Business & Economics",
+      "exact_degree": "Marketing",
+      "primary_interest": "Research & Analysis",
+      "experience": "3+ Years"
+    },
+    "recommendation": {
+      "career_specialization": "Senior Market Research Analyst",
+      "reasoning": "Based on your Degree in Marketing, your interest in Research & Analysis, and having 3+ Years experience, you are perfectly aligned for this role."
+    }
+  },
+  {
+    "id": 100,
+    "conditions": {
+      "education_level": "Diploma",
+      "field_of_study": "Business & Economics",
+      "exact_degree": "Marketing",
+      "primary_interest": "Research & Analysis",
+      "experience": "None"
+    },
+    "recommendation": {
+      "career_specialization": "Junior Assistant Market Research Analyst",
+      "reasoning": "Based on your Diploma in Marketing, your interest in Research & Analysis, and having None experience, you are perfectly aligned for this role."
+    }
+  },
+  {
+    "id": 101,
+    "conditions": {
+      "education_level": "Diploma",
+      "field_of_study": "Business & Economics",
+      "exact_degree": "Marketing",
+      "primary_interest": "Research & Analysis",
+      "experience": "1-3 Years"
+    },
+    "recommendation": {
+      "career_specialization": "Assistant Market Research Analyst",
+      "reasoning": "Based on your Diploma in Marketing, your interest in Research & Analysis, and having 1-3 Years experience, you are perfectly aligned for this role."
+    }
+  },
+  {
+    "id": 102,
+    "conditions": {
+      "education_level": "Diploma",
+      "field_of_study": "Business & Economics",
+      "exact_degree": "Marketing",
+      "primary_interest": "Research & Analysis",
+      "experience": "3+ Years"
+    },
+    "recommendation": {
+      "career_specialization": "Assistant Market Research Analyst",
+      "reasoning": "Based on your Diploma in Marketing, your interest in Research & Analysis, and having 3+ Years experience, you are perfectly aligned for this role."
+    }
+  },
+  {
+    "id": 103,
+    "conditions": {
+      "education_level": "Degree",
+      "field_of_study": "Business & Economics",
+      "exact_degree": "Marketing",
+      "primary_interest": "Management & Leadership",
+      "experience": "None"
+    },
+    "recommendation": {
+      "career_specialization": "Junior Chief Marketing Officer",
+      "reasoning": "Based on your Degree in Marketing, your interest in Management & Leadership, and having None experience, you are perfectly aligned for this role."
+    }
+  },
+  {
+    "id": 104,
+    "conditions": {
+      "education_level": "Degree",
+      "field_of_study": "Business & Economics",
+      "exact_degree": "Marketing",
+      "primary_interest": "Management & Leadership",
+      "experience": "1-3 Years"
+    },
+    "recommendation": {
+      "career_specialization": "Chief Marketing Officer",
+      "reasoning": "Based on your Degree in Marketing, your interest in Management & Leadership, and having 1-3 Years experience, you are perfectly aligned for this role."
+    }
+  },
+  {
+    "id": 105,
+    "conditions": {
+      "education_level": "Degree",
+      "field_of_study": "Business & Economics",
+      "exact_degree": "Marketing",
+      "primary_interest": "Management & Leadership",
+      "experience": "3+ Years"
+    },
+    "recommendation": {
+      "career_specialization": "Senior Chief Marketing Officer",
+      "reasoning": "Based on your Degree in Marketing, your interest in Management & Leadership, and having 3+ Years experience, you are perfectly aligned for this role."
+    }
+  },
+  {
+    "id": 106,
+    "conditions": {
+      "education_level": "Diploma",
+      "field_of_study": "Business & Economics",
+      "exact_degree": "Marketing",
+      "primary_interest": "Management & Leadership",
+      "experience": "None"
+    },
+    "recommendation": {
+      "career_specialization": "Junior Assistant Chief Marketing Officer",
+      "reasoning": "Based on your Diploma in Marketing, your interest in Management & Leadership, and having None experience, you are perfectly aligned for this role."
+    }
+  },
+  {
+    "id": 107,
+    "conditions": {
+      "education_level": "Diploma",
+      "field_of_study": "Business & Economics",
+      "exact_degree": "Marketing",
+      "primary_interest": "Management & Leadership",
+      "experience": "1-3 Years"
+    },
+    "recommendation": {
+      "career_specialization": "Assistant Chief Marketing Officer",
+      "reasoning": "Based on your Diploma in Marketing, your interest in Management & Leadership, and having 1-3 Years experience, you are perfectly aligned for this role."
+    }
+  },
+  {
+    "id": 108,
+    "conditions": {
+      "education_level": "Diploma",
+      "field_of_study": "Business & Economics",
+      "exact_degree": "Marketing",
+      "primary_interest": "Management & Leadership",
+      "experience": "3+ Years"
+    },
+    "recommendation": {
+      "career_specialization": "Assistant Chief Marketing Officer",
+      "reasoning": "Based on your Diploma in Marketing, your interest in Management & Leadership, and having 3+ Years experience, you are perfectly aligned for this role."
+    }
+  },
+  {
+    "id": 109,
+    "conditions": {
+      "field_of_study": "Business & Economics",
+      "exact_degree": "Marketing"
+    },
+    "recommendation": {
+      "career_specialization": "Marketing Specialist",
+      "reasoning": "With your background in Marketing, you have a broad range of opportunities within the Business & Economics sector."
+    }
+  },
+  {
+    "id": 110,
+    "conditions": {
+      "field_of_study": "Business & Economics",
+      "exact_degree": "Human Resources"
+    },
+    "recommendation": {
+      "career_specialization": "Human Resources Specialist",
+      "reasoning": "With your background in Human Resources, you have a broad range of opportunities within the Business & Economics sector."
+    }
+  },
+  {
+    "id": 111,
+    "conditions": {
+      "field_of_study": "Business & Economics",
+      "exact_degree": "Economics"
+    },
+    "recommendation": {
+      "career_specialization": "Economics Specialist",
+      "reasoning": "With your background in Economics, you have a broad range of opportunities within the Business & Economics sector."
+    }
+  },
+  {
+    "id": 112,
+    "conditions": {
+      "field_of_study": "Engineering",
+      "exact_degree": "Civil Engineering"
+    },
+    "recommendation": {
+      "career_specialization": "Civil Engineering Specialist",
+      "reasoning": "With your background in Civil Engineering, you have a broad range of opportunities within the Engineering sector."
+    }
+  },
+  {
+    "id": 113,
+    "conditions": {
+      "field_of_study": "Engineering",
+      "exact_degree": "Mechanical Engineering"
+    },
+    "recommendation": {
+      "career_specialization": "Mechanical Engineering Specialist",
+      "reasoning": "With your background in Mechanical Engineering, you have a broad range of opportunities within the Engineering sector."
+    }
+  },
+  {
+    "id": 114,
+    "conditions": {
+      "field_of_study": "Engineering",
+      "exact_degree": "Electrical Engineering"
+    },
+    "recommendation": {
+      "career_specialization": "Electrical Engineering Specialist",
+      "reasoning": "With your background in Electrical Engineering, you have a broad range of opportunities within the Engineering sector."
+    }
+  },
+  {
+    "id": 115,
+    "conditions": {
+      "education_level": "Degree",
+      "field_of_study": "Engineering",
+      "exact_degree": "Software Engineering",
+      "primary_interest": "Technical & Practical Application",
+      "experience": "None"
+    },
+    "recommendation": {
+      "career_specialization": "Junior Senior Full-Stack Developer",
+      "reasoning": "Based on your Degree in Software Engineering, your interest in Technical & Practical Application, and having None experience, you are perfectly aligned for this role."
+    }
+  },
+  {
+    "id": 116,
+    "conditions": {
+      "education_level": "Degree",
+      "field_of_study": "Engineering",
+      "exact_degree": "Software Engineering",
+      "primary_interest": "Technical & Practical Application",
+      "experience": "1-3 Years"
+    },
+    "recommendation": {
+      "career_specialization": "Senior Full-Stack Developer",
+      "reasoning": "Based on your Degree in Software Engineering, your interest in Technical & Practical Application, and having 1-3 Years experience, you are perfectly aligned for this role."
+    }
+  },
+  {
+    "id": 117,
+    "conditions": {
+      "education_level": "Degree",
+      "field_of_study": "Engineering",
+      "exact_degree": "Software Engineering",
+      "primary_interest": "Technical & Practical Application",
+      "experience": "3+ Years"
+    },
+    "recommendation": {
+      "career_specialization": "Senior Senior Full-Stack Developer",
+      "reasoning": "Based on your Degree in Software Engineering, your interest in Technical & Practical Application, and having 3+ Years experience, you are perfectly aligned for this role."
+    }
+  },
+  {
+    "id": 118,
+    "conditions": {
+      "education_level": "Diploma",
+      "field_of_study": "Engineering",
+      "exact_degree": "Software Engineering",
+      "primary_interest": "Technical & Practical Application",
+      "experience": "None"
+    },
+    "recommendation": {
+      "career_specialization": "Junior Assistant Senior Full-Stack Developer",
+      "reasoning": "Based on your Diploma in Software Engineering, your interest in Technical & Practical Application, and having None experience, you are perfectly aligned for this role."
+    }
+  },
+  {
+    "id": 119,
+    "conditions": {
+      "education_level": "Diploma",
+      "field_of_study": "Engineering",
+      "exact_degree": "Software Engineering",
+      "primary_interest": "Technical & Practical Application",
+      "experience": "1-3 Years"
+    },
+    "recommendation": {
+      "career_specialization": "Assistant Senior Full-Stack Developer",
+      "reasoning": "Based on your Diploma in Software Engineering, your interest in Technical & Practical Application, and having 1-3 Years experience, you are perfectly aligned for this role."
+    }
+  },
+  {
+    "id": 120,
+    "conditions": {
+      "education_level": "Diploma",
+      "field_of_study": "Engineering",
+      "exact_degree": "Software Engineering",
+      "primary_interest": "Technical & Practical Application",
+      "experience": "3+ Years"
+    },
+    "recommendation": {
+      "career_specialization": "Assistant Senior Full-Stack Developer",
+      "reasoning": "Based on your Diploma in Software Engineering, your interest in Technical & Practical Application, and having 3+ Years experience, you are perfectly aligned for this role."
+    }
+  },
+  {
+    "id": 121,
+    "conditions": {
+      "education_level": "Degree",
+      "field_of_study": "Engineering",
+      "exact_degree": "Software Engineering",
+      "primary_interest": "Management & Leadership",
+      "experience": "None"
+    },
+    "recommendation": {
+      "career_specialization": "Junior Software Engineering Manager",
+      "reasoning": "Based on your Degree in Software Engineering, your interest in Management & Leadership, and having None experience, you are perfectly aligned for this role."
+    }
+  },
+  {
+    "id": 122,
+    "conditions": {
+      "education_level": "Degree",
+      "field_of_study": "Engineering",
+      "exact_degree": "Software Engineering",
+      "primary_interest": "Management & Leadership",
+      "experience": "1-3 Years"
+    },
+    "recommendation": {
+      "career_specialization": "Software Engineering Manager",
+      "reasoning": "Based on your Degree in Software Engineering, your interest in Management & Leadership, and having 1-3 Years experience, you are perfectly aligned for this role."
+    }
+  },
+  {
+    "id": 123,
+    "conditions": {
+      "education_level": "Degree",
+      "field_of_study": "Engineering",
+      "exact_degree": "Software Engineering",
+      "primary_interest": "Management & Leadership",
+      "experience": "3+ Years"
+    },
+    "recommendation": {
+      "career_specialization": "Senior Software Engineering Manager",
+      "reasoning": "Based on your Degree in Software Engineering, your interest in Management & Leadership, and having 3+ Years experience, you are perfectly aligned for this role."
+    }
+  },
+  {
+    "id": 124,
+    "conditions": {
+      "education_level": "Diploma",
+      "field_of_study": "Engineering",
+      "exact_degree": "Software Engineering",
+      "primary_interest": "Management & Leadership",
+      "experience": "None"
+    },
+    "recommendation": {
+      "career_specialization": "Junior Assistant Software Engineering Manager",
+      "reasoning": "Based on your Diploma in Software Engineering, your interest in Management & Leadership, and having None experience, you are perfectly aligned for this role."
+    }
+  },
+  {
+    "id": 125,
+    "conditions": {
+      "education_level": "Diploma",
+      "field_of_study": "Engineering",
+      "exact_degree": "Software Engineering",
+      "primary_interest": "Management & Leadership",
+      "experience": "1-3 Years"
+    },
+    "recommendation": {
+      "career_specialization": "Assistant Software Engineering Manager",
+      "reasoning": "Based on your Diploma in Software Engineering, your interest in Management & Leadership, and having 1-3 Years experience, you are perfectly aligned for this role."
+    }
+  },
+  {
+    "id": 126,
+    "conditions": {
+      "education_level": "Diploma",
+      "field_of_study": "Engineering",
+      "exact_degree": "Software Engineering",
+      "primary_interest": "Management & Leadership",
+      "experience": "3+ Years"
+    },
+    "recommendation": {
+      "career_specialization": "Assistant Software Engineering Manager",
+      "reasoning": "Based on your Diploma in Software Engineering, your interest in Management & Leadership, and having 3+ Years experience, you are perfectly aligned for this role."
+    }
+  },
+  {
+    "id": 127,
+    "conditions": {
+      "education_level": "Degree",
+      "field_of_study": "Engineering",
+      "exact_degree": "Software Engineering",
+      "primary_interest": "Research & Analysis",
+      "experience": "None"
+    },
+    "recommendation": {
+      "career_specialization": "Junior Systems Architect",
+      "reasoning": "Based on your Degree in Software Engineering, your interest in Research & Analysis, and having None experience, you are perfectly aligned for this role."
+    }
+  },
+  {
+    "id": 128,
+    "conditions": {
+      "education_level": "Degree",
+      "field_of_study": "Engineering",
+      "exact_degree": "Software Engineering",
+      "primary_interest": "Research & Analysis",
+      "experience": "1-3 Years"
+    },
+    "recommendation": {
+      "career_specialization": "Systems Architect",
+      "reasoning": "Based on your Degree in Software Engineering, your interest in Research & Analysis, and having 1-3 Years experience, you are perfectly aligned for this role."
+    }
+  },
+  {
+    "id": 129,
+    "conditions": {
+      "education_level": "Degree",
+      "field_of_study": "Engineering",
+      "exact_degree": "Software Engineering",
+      "primary_interest": "Research & Analysis",
+      "experience": "3+ Years"
+    },
+    "recommendation": {
+      "career_specialization": "Senior Systems Architect",
+      "reasoning": "Based on your Degree in Software Engineering, your interest in Research & Analysis, and having 3+ Years experience, you are perfectly aligned for this role."
+    }
+  },
+  {
+    "id": 130,
+    "conditions": {
+      "education_level": "Diploma",
+      "field_of_study": "Engineering",
+      "exact_degree": "Software Engineering",
+      "primary_interest": "Research & Analysis",
+      "experience": "None"
+    },
+    "recommendation": {
+      "career_specialization": "Junior Assistant Systems Architect",
+      "reasoning": "Based on your Diploma in Software Engineering, your interest in Research & Analysis, and having None experience, you are perfectly aligned for this role."
+    }
+  },
+  {
+    "id": 131,
+    "conditions": {
+      "education_level": "Diploma",
+      "field_of_study": "Engineering",
+      "exact_degree": "Software Engineering",
+      "primary_interest": "Research & Analysis",
+      "experience": "1-3 Years"
+    },
+    "recommendation": {
+      "career_specialization": "Assistant Systems Architect",
+      "reasoning": "Based on your Diploma in Software Engineering, your interest in Research & Analysis, and having 1-3 Years experience, you are perfectly aligned for this role."
+    }
+  },
+  {
+    "id": 132,
+    "conditions": {
+      "education_level": "Diploma",
+      "field_of_study": "Engineering",
+      "exact_degree": "Software Engineering",
+      "primary_interest": "Research & Analysis",
+      "experience": "3+ Years"
+    },
+    "recommendation": {
+      "career_specialization": "Assistant Systems Architect",
+      "reasoning": "Based on your Diploma in Software Engineering, your interest in Research & Analysis, and having 3+ Years experience, you are perfectly aligned for this role."
+    }
+  },
+  {
+    "id": 133,
+    "conditions": {
+      "field_of_study": "Engineering",
+      "exact_degree": "Software Engineering"
+    },
+    "recommendation": {
+      "career_specialization": "Software Engineering Specialist",
+      "reasoning": "With your background in Software Engineering, you have a broad range of opportunities within the Engineering sector."
+    }
+  },
+  {
+    "id": 134,
+    "conditions": {
+      "field_of_study": "Computing & IT",
+      "exact_degree": "Computer Science"
+    },
+    "recommendation": {
+      "career_specialization": "Computer Science Specialist",
+      "reasoning": "With your background in Computer Science, you have a broad range of opportunities within the Computing & IT sector."
+    }
+  },
+  {
+    "id": 135,
+    "conditions": {
+      "education_level": "Degree",
+      "field_of_study": "Computing & IT",
+      "exact_degree": "Cybersecurity",
+      "primary_interest": "Technical & Practical Application",
+      "experience": "None"
+    },
+    "recommendation": {
+      "career_specialization": "Junior Penetration Tester",
+      "reasoning": "Based on your Degree in Cybersecurity, your interest in Technical & Practical Application, and having None experience, you are perfectly aligned for this role."
+    }
+  },
+  {
+    "id": 136,
+    "conditions": {
+      "education_level": "Degree",
+      "field_of_study": "Computing & IT",
+      "exact_degree": "Cybersecurity",
+      "primary_interest": "Technical & Practical Application",
+      "experience": "1-3 Years"
+    },
+    "recommendation": {
+      "career_specialization": "Penetration Tester",
+      "reasoning": "Based on your Degree in Cybersecurity, your interest in Technical & Practical Application, and having 1-3 Years experience, you are perfectly aligned for this role."
+    }
+  },
+  {
+    "id": 137,
+    "conditions": {
+      "education_level": "Degree",
+      "field_of_study": "Computing & IT",
+      "exact_degree": "Cybersecurity",
+      "primary_interest": "Technical & Practical Application",
+      "experience": "3+ Years"
+    },
+    "recommendation": {
+      "career_specialization": "Senior Penetration Tester",
+      "reasoning": "Based on your Degree in Cybersecurity, your interest in Technical & Practical Application, and having 3+ Years experience, you are perfectly aligned for this role."
+    }
+  },
+  {
+    "id": 138,
+    "conditions": {
+      "education_level": "Diploma",
+      "field_of_study": "Computing & IT",
+      "exact_degree": "Cybersecurity",
+      "primary_interest": "Technical & Practical Application",
+      "experience": "None"
+    },
+    "recommendation": {
+      "career_specialization": "Junior Assistant Penetration Tester",
+      "reasoning": "Based on your Diploma in Cybersecurity, your interest in Technical & Practical Application, and having None experience, you are perfectly aligned for this role."
+    }
+  },
+  {
+    "id": 139,
+    "conditions": {
+      "education_level": "Diploma",
+      "field_of_study": "Computing & IT",
+      "exact_degree": "Cybersecurity",
+      "primary_interest": "Technical & Practical Application",
+      "experience": "1-3 Years"
+    },
+    "recommendation": {
+      "career_specialization": "Assistant Penetration Tester",
+      "reasoning": "Based on your Diploma in Cybersecurity, your interest in Technical & Practical Application, and having 1-3 Years experience, you are perfectly aligned for this role."
+    }
+  },
+  {
+    "id": 140,
+    "conditions": {
+      "education_level": "Diploma",
+      "field_of_study": "Computing & IT",
+      "exact_degree": "Cybersecurity",
+      "primary_interest": "Technical & Practical Application",
+      "experience": "3+ Years"
+    },
+    "recommendation": {
+      "career_specialization": "Assistant Penetration Tester",
+      "reasoning": "Based on your Diploma in Cybersecurity, your interest in Technical & Practical Application, and having 3+ Years experience, you are perfectly aligned for this role."
+    }
+  },
+  {
+    "id": 141,
+    "conditions": {
+      "education_level": "Degree",
+      "field_of_study": "Computing & IT",
+      "exact_degree": "Cybersecurity",
+      "primary_interest": "Management & Leadership",
+      "experience": "None"
+    },
+    "recommendation": {
+      "career_specialization": "Junior Chief Information Security Officer",
+      "reasoning": "Based on your Degree in Cybersecurity, your interest in Management & Leadership, and having None experience, you are perfectly aligned for this role."
+    }
+  },
+  {
+    "id": 142,
+    "conditions": {
+      "education_level": "Degree",
+      "field_of_study": "Computing & IT",
+      "exact_degree": "Cybersecurity",
+      "primary_interest": "Management & Leadership",
+      "experience": "1-3 Years"
+    },
+    "recommendation": {
+      "career_specialization": "Chief Information Security Officer",
+      "reasoning": "Based on your Degree in Cybersecurity, your interest in Management & Leadership, and having 1-3 Years experience, you are perfectly aligned for this role."
+    }
+  },
+  {
+    "id": 143,
+    "conditions": {
+      "education_level": "Degree",
+      "field_of_study": "Computing & IT",
+      "exact_degree": "Cybersecurity",
+      "primary_interest": "Management & Leadership",
+      "experience": "3+ Years"
+    },
+    "recommendation": {
+      "career_specialization": "Senior Chief Information Security Officer",
+      "reasoning": "Based on your Degree in Cybersecurity, your interest in Management & Leadership, and having 3+ Years experience, you are perfectly aligned for this role."
+    }
+  },
+  {
+    "id": 144,
+    "conditions": {
+      "education_level": "Diploma",
+      "field_of_study": "Computing & IT",
+      "exact_degree": "Cybersecurity",
+      "primary_interest": "Management & Leadership",
+      "experience": "None"
+    },
+    "recommendation": {
+      "career_specialization": "Junior Assistant Chief Information Security Officer",
+      "reasoning": "Based on your Diploma in Cybersecurity, your interest in Management & Leadership, and having None experience, you are perfectly aligned for this role."
+    }
+  },
+  {
+    "id": 145,
+    "conditions": {
+      "education_level": "Diploma",
+      "field_of_study": "Computing & IT",
+      "exact_degree": "Cybersecurity",
+      "primary_interest": "Management & Leadership",
+      "experience": "1-3 Years"
+    },
+    "recommendation": {
+      "career_specialization": "Assistant Chief Information Security Officer",
+      "reasoning": "Based on your Diploma in Cybersecurity, your interest in Management & Leadership, and having 1-3 Years experience, you are perfectly aligned for this role."
+    }
+  },
+  {
+    "id": 146,
+    "conditions": {
+      "education_level": "Diploma",
+      "field_of_study": "Computing & IT",
+      "exact_degree": "Cybersecurity",
+      "primary_interest": "Management & Leadership",
+      "experience": "3+ Years"
+    },
+    "recommendation": {
+      "career_specialization": "Assistant Chief Information Security Officer",
+      "reasoning": "Based on your Diploma in Cybersecurity, your interest in Management & Leadership, and having 3+ Years experience, you are perfectly aligned for this role."
+    }
+  },
+  {
+    "id": 147,
+    "conditions": {
+      "education_level": "Degree",
+      "field_of_study": "Computing & IT",
+      "exact_degree": "Cybersecurity",
+      "primary_interest": "Research & Analysis",
+      "experience": "None"
+    },
+    "recommendation": {
+      "career_specialization": "Junior Threat Intelligence Analyst",
+      "reasoning": "Based on your Degree in Cybersecurity, your interest in Research & Analysis, and having None experience, you are perfectly aligned for this role."
+    }
+  },
+  {
+    "id": 148,
+    "conditions": {
+      "education_level": "Degree",
+      "field_of_study": "Computing & IT",
+      "exact_degree": "Cybersecurity",
+      "primary_interest": "Research & Analysis",
+      "experience": "1-3 Years"
+    },
+    "recommendation": {
+      "career_specialization": "Threat Intelligence Analyst",
+      "reasoning": "Based on your Degree in Cybersecurity, your interest in Research & Analysis, and having 1-3 Years experience, you are perfectly aligned for this role."
+    }
+  },
+  {
+    "id": 149,
+    "conditions": {
+      "education_level": "Degree",
+      "field_of_study": "Computing & IT",
+      "exact_degree": "Cybersecurity",
+      "primary_interest": "Research & Analysis",
+      "experience": "3+ Years"
+    },
+    "recommendation": {
+      "career_specialization": "Senior Threat Intelligence Analyst",
+      "reasoning": "Based on your Degree in Cybersecurity, your interest in Research & Analysis, and having 3+ Years experience, you are perfectly aligned for this role."
+    }
+  },
+  {
+    "id": 150,
+    "conditions": {
+      "education_level": "Diploma",
+      "field_of_study": "Computing & IT",
+      "exact_degree": "Cybersecurity",
+      "primary_interest": "Research & Analysis",
+      "experience": "None"
+    },
+    "recommendation": {
+      "career_specialization": "Junior Assistant Threat Intelligence Analyst",
+      "reasoning": "Based on your Diploma in Cybersecurity, your interest in Research & Analysis, and having None experience, you are perfectly aligned for this role."
+    }
+  },
+  {
+    "id": 151,
+    "conditions": {
+      "education_level": "Diploma",
+      "field_of_study": "Computing & IT",
+      "exact_degree": "Cybersecurity",
+      "primary_interest": "Research & Analysis",
+      "experience": "1-3 Years"
+    },
+    "recommendation": {
+      "career_specialization": "Assistant Threat Intelligence Analyst",
+      "reasoning": "Based on your Diploma in Cybersecurity, your interest in Research & Analysis, and having 1-3 Years experience, you are perfectly aligned for this role."
+    }
+  },
+  {
+    "id": 152,
+    "conditions": {
+      "education_level": "Diploma",
+      "field_of_study": "Computing & IT",
+      "exact_degree": "Cybersecurity",
+      "primary_interest": "Research & Analysis",
+      "experience": "3+ Years"
+    },
+    "recommendation": {
+      "career_specialization": "Assistant Threat Intelligence Analyst",
+      "reasoning": "Based on your Diploma in Cybersecurity, your interest in Research & Analysis, and having 3+ Years experience, you are perfectly aligned for this role."
+    }
+  },
+  {
+    "id": 153,
+    "conditions": {
+      "field_of_study": "Computing & IT",
+      "exact_degree": "Cybersecurity"
+    },
+    "recommendation": {
+      "career_specialization": "Cybersecurity Specialist",
+      "reasoning": "With your background in Cybersecurity, you have a broad range of opportunities within the Computing & IT sector."
+    }
+  },
+  {
+    "id": 154,
+    "conditions": {
+      "field_of_study": "Computing & IT",
+      "exact_degree": "Data Science"
+    },
+    "recommendation": {
+      "career_specialization": "Data Science Specialist",
+      "reasoning": "With your background in Data Science, you have a broad range of opportunities within the Computing & IT sector."
+    }
+  },
+  {
+    "id": 155,
+    "conditions": {
+      "field_of_study": "Computing & IT",
+      "exact_degree": "IT Management"
+    },
+    "recommendation": {
+      "career_specialization": "IT Management Specialist",
+      "reasoning": "With your background in IT Management, you have a broad range of opportunities within the Computing & IT sector."
+    }
+  },
+  {
+    "id": 156,
+    "conditions": {
+      "field_of_study": "Hospitality & Tourism",
+      "exact_degree": "Culinary Arts"
+    },
+    "recommendation": {
+      "career_specialization": "Culinary Arts Specialist",
+      "reasoning": "With your background in Culinary Arts, you have a broad range of opportunities within the Hospitality & Tourism sector."
+    }
+  },
+  {
+    "id": 157,
+    "conditions": {
+      "field_of_study": "Hospitality & Tourism",
+      "exact_degree": "Hotel Management"
+    },
+    "recommendation": {
+      "career_specialization": "Hotel Management Specialist",
+      "reasoning": "With your background in Hotel Management, you have a broad range of opportunities within the Hospitality & Tourism sector."
+    }
+  },
+  {
+    "id": 158,
+    "conditions": {
+      "field_of_study": "Hospitality & Tourism",
+      "exact_degree": "Tourism & Travel"
+    },
+    "recommendation": {
+      "career_specialization": "Tourism & Travel Specialist",
+      "reasoning": "With your background in Tourism & Travel, you have a broad range of opportunities within the Hospitality & Tourism sector."
+    }
+  },
+  {
+    "id": 159,
+    "conditions": {
+      "field_of_study": "Hospitality & Tourism",
+      "exact_degree": "Event Management"
+    },
+    "recommendation": {
+      "career_specialization": "Event Management Specialist",
+      "reasoning": "With your background in Event Management, you have a broad range of opportunities within the Hospitality & Tourism sector."
+    }
+  },
+  {
+    "id": 160,
+    "conditions": {
+      "field_of_study": "Education & Arts",
+      "exact_degree": "Graphic Design"
+    },
+    "recommendation": {
+      "career_specialization": "Graphic Design Specialist",
+      "reasoning": "With your background in Graphic Design, you have a broad range of opportunities within the Education & Arts sector."
+    }
+  },
+  {
+    "id": 161,
+    "conditions": {
+      "field_of_study": "Education & Arts",
+      "exact_degree": "Literature & Linguistics"
+    },
+    "recommendation": {
+      "career_specialization": "Literature & Linguistics Specialist",
+      "reasoning": "With your background in Literature & Linguistics, you have a broad range of opportunities within the Education & Arts sector."
+    }
+  },
+  {
+    "id": 162,
+    "conditions": {
+      "field_of_study": "Education & Arts",
+      "exact_degree": "History & Sociology"
+    },
+    "recommendation": {
+      "career_specialization": "History & Sociology Specialist",
+      "reasoning": "With your background in History & Sociology, you have a broad range of opportunities within the Education & Arts sector."
+    }
+  },
+  {
+    "id": 163,
+    "conditions": {
+      "field_of_study": "Education & Arts",
+      "exact_degree": "Special Education"
+    },
+    "recommendation": {
+      "career_specialization": "Special Education Specialist",
+      "reasoning": "With your background in Special Education, you have a broad range of opportunities within the Education & Arts sector."
+    }
+  },
+  {
+    "id": 164,
+    "conditions": {
+      "education_level": "Degree",
+      "field_of_study": "Law & Justice",
+      "exact_degree": "Corporate Law",
+      "primary_interest": "Direct Care / Client Facing",
+      "experience": "None"
+    },
+    "recommendation": {
+      "career_specialization": "Junior Corporate Attorney",
+      "reasoning": "Based on your Degree in Corporate Law, your interest in Direct Care / Client Facing, and having None experience, you are perfectly aligned for this role."
+    }
+  },
+  {
+    "id": 165,
+    "conditions": {
+      "education_level": "Degree",
+      "field_of_study": "Law & Justice",
+      "exact_degree": "Corporate Law",
+      "primary_interest": "Direct Care / Client Facing",
+      "experience": "1-3 Years"
+    },
+    "recommendation": {
+      "career_specialization": "Corporate Attorney",
+      "reasoning": "Based on your Degree in Corporate Law, your interest in Direct Care / Client Facing, and having 1-3 Years experience, you are perfectly aligned for this role."
+    }
+  },
+  {
+    "id": 166,
+    "conditions": {
+      "education_level": "Degree",
+      "field_of_study": "Law & Justice",
+      "exact_degree": "Corporate Law",
+      "primary_interest": "Direct Care / Client Facing",
+      "experience": "3+ Years"
+    },
+    "recommendation": {
+      "career_specialization": "Senior Corporate Attorney",
+      "reasoning": "Based on your Degree in Corporate Law, your interest in Direct Care / Client Facing, and having 3+ Years experience, you are perfectly aligned for this role."
+    }
+  },
+  {
+    "id": 167,
+    "conditions": {
+      "education_level": "Diploma",
+      "field_of_study": "Law & Justice",
+      "exact_degree": "Corporate Law",
+      "primary_interest": "Direct Care / Client Facing",
+      "experience": "None"
+    },
+    "recommendation": {
+      "career_specialization": "Junior Assistant Corporate Attorney",
+      "reasoning": "Based on your Diploma in Corporate Law, your interest in Direct Care / Client Facing, and having None experience, you are perfectly aligned for this role."
+    }
+  },
+  {
+    "id": 168,
+    "conditions": {
+      "education_level": "Diploma",
+      "field_of_study": "Law & Justice",
+      "exact_degree": "Corporate Law",
+      "primary_interest": "Direct Care / Client Facing",
+      "experience": "1-3 Years"
+    },
+    "recommendation": {
+      "career_specialization": "Assistant Corporate Attorney",
+      "reasoning": "Based on your Diploma in Corporate Law, your interest in Direct Care / Client Facing, and having 1-3 Years experience, you are perfectly aligned for this role."
+    }
+  },
+  {
+    "id": 169,
+    "conditions": {
+      "education_level": "Diploma",
+      "field_of_study": "Law & Justice",
+      "exact_degree": "Corporate Law",
+      "primary_interest": "Direct Care / Client Facing",
+      "experience": "3+ Years"
+    },
+    "recommendation": {
+      "career_specialization": "Assistant Corporate Attorney",
+      "reasoning": "Based on your Diploma in Corporate Law, your interest in Direct Care / Client Facing, and having 3+ Years experience, you are perfectly aligned for this role."
+    }
+  },
+  {
+    "id": 170,
+    "conditions": {
+      "education_level": "Degree",
+      "field_of_study": "Law & Justice",
+      "exact_degree": "Corporate Law",
+      "primary_interest": "Management & Leadership",
+      "experience": "None"
+    },
+    "recommendation": {
+      "career_specialization": "Junior General Counsel",
+      "reasoning": "Based on your Degree in Corporate Law, your interest in Management & Leadership, and having None experience, you are perfectly aligned for this role."
+    }
+  },
+  {
+    "id": 171,
+    "conditions": {
+      "education_level": "Degree",
+      "field_of_study": "Law & Justice",
+      "exact_degree": "Corporate Law",
+      "primary_interest": "Management & Leadership",
+      "experience": "1-3 Years"
+    },
+    "recommendation": {
+      "career_specialization": "General Counsel",
+      "reasoning": "Based on your Degree in Corporate Law, your interest in Management & Leadership, and having 1-3 Years experience, you are perfectly aligned for this role."
+    }
+  },
+  {
+    "id": 172,
+    "conditions": {
+      "education_level": "Degree",
+      "field_of_study": "Law & Justice",
+      "exact_degree": "Corporate Law",
+      "primary_interest": "Management & Leadership",
+      "experience": "3+ Years"
+    },
+    "recommendation": {
+      "career_specialization": "Senior General Counsel",
+      "reasoning": "Based on your Degree in Corporate Law, your interest in Management & Leadership, and having 3+ Years experience, you are perfectly aligned for this role."
+    }
+  },
+  {
+    "id": 173,
+    "conditions": {
+      "education_level": "Diploma",
+      "field_of_study": "Law & Justice",
+      "exact_degree": "Corporate Law",
+      "primary_interest": "Management & Leadership",
+      "experience": "None"
+    },
+    "recommendation": {
+      "career_specialization": "Junior Assistant General Counsel",
+      "reasoning": "Based on your Diploma in Corporate Law, your interest in Management & Leadership, and having None experience, you are perfectly aligned for this role."
+    }
+  },
+  {
+    "id": 174,
+    "conditions": {
+      "education_level": "Diploma",
+      "field_of_study": "Law & Justice",
+      "exact_degree": "Corporate Law",
+      "primary_interest": "Management & Leadership",
+      "experience": "1-3 Years"
+    },
+    "recommendation": {
+      "career_specialization": "Assistant General Counsel",
+      "reasoning": "Based on your Diploma in Corporate Law, your interest in Management & Leadership, and having 1-3 Years experience, you are perfectly aligned for this role."
+    }
+  },
+  {
+    "id": 175,
+    "conditions": {
+      "education_level": "Diploma",
+      "field_of_study": "Law & Justice",
+      "exact_degree": "Corporate Law",
+      "primary_interest": "Management & Leadership",
+      "experience": "3+ Years"
+    },
+    "recommendation": {
+      "career_specialization": "Assistant General Counsel",
+      "reasoning": "Based on your Diploma in Corporate Law, your interest in Management & Leadership, and having 3+ Years experience, you are perfectly aligned for this role."
+    }
+  },
+  {
+    "id": 176,
+    "conditions": {
+      "field_of_study": "Law & Justice",
+      "exact_degree": "Corporate Law"
+    },
+    "recommendation": {
+      "career_specialization": "Corporate Law Specialist",
+      "reasoning": "With your background in Corporate Law, you have a broad range of opportunities within the Law & Justice sector."
+    }
+  },
+  {
+    "id": 177,
+    "conditions": {
+      "field_of_study": "Law & Justice",
+      "exact_degree": "Criminal Justice"
+    },
+    "recommendation": {
+      "career_specialization": "Criminal Justice Specialist",
+      "reasoning": "With your background in Criminal Justice, you have a broad range of opportunities within the Law & Justice sector."
+    }
+  },
+  {
+    "id": 178,
+    "conditions": {
+      "field_of_study": "Law & Justice",
+      "exact_degree": "International Law"
+    },
+    "recommendation": {
+      "career_specialization": "International Law Specialist",
+      "reasoning": "With your background in International Law, you have a broad range of opportunities within the Law & Justice sector."
+    }
+  },
+  {
+    "id": 179,
+    "conditions": {
+      "field_of_study": "Law & Justice",
+      "exact_degree": "Paralegal Studies"
+    },
+    "recommendation": {
+      "career_specialization": "Paralegal Studies Specialist",
+      "reasoning": "With your background in Paralegal Studies, you have a broad range of opportunities within the Law & Justice sector."
+    }
+  },
+  {
+    "id": 180,
+    "conditions": {
+      "field_of_study": "Agriculture & Environment",
+      "exact_degree": "Agricultural Engineering"
+    },
+    "recommendation": {
+      "career_specialization": "Agricultural Engineering Specialist",
+      "reasoning": "With your background in Agricultural Engineering, you have a broad range of opportunities within the Agriculture & Environment sector."
+    }
+  },
+  {
+    "id": 181,
+    "conditions": {
+      "education_level": "Degree",
+      "field_of_study": "Agriculture & Environment",
+      "exact_degree": "Environmental Science",
+      "primary_interest": "Research & Analysis",
+      "experience": "None"
+    },
+    "recommendation": {
+      "career_specialization": "Junior Environmental Policy Analyst",
+      "reasoning": "Based on your Degree in Environmental Science, your interest in Research & Analysis, and having None experience, you are perfectly aligned for this role."
+    }
+  },
+  {
+    "id": 182,
+    "conditions": {
+      "education_level": "Degree",
+      "field_of_study": "Agriculture & Environment",
+      "exact_degree": "Environmental Science",
+      "primary_interest": "Research & Analysis",
+      "experience": "1-3 Years"
+    },
+    "recommendation": {
+      "career_specialization": "Environmental Policy Analyst",
+      "reasoning": "Based on your Degree in Environmental Science, your interest in Research & Analysis, and having 1-3 Years experience, you are perfectly aligned for this role."
+    }
+  },
+  {
+    "id": 183,
+    "conditions": {
+      "education_level": "Degree",
+      "field_of_study": "Agriculture & Environment",
+      "exact_degree": "Environmental Science",
+      "primary_interest": "Research & Analysis",
+      "experience": "3+ Years"
+    },
+    "recommendation": {
+      "career_specialization": "Senior Environmental Policy Analyst",
+      "reasoning": "Based on your Degree in Environmental Science, your interest in Research & Analysis, and having 3+ Years experience, you are perfectly aligned for this role."
+    }
+  },
+  {
+    "id": 184,
+    "conditions": {
+      "education_level": "Diploma",
+      "field_of_study": "Agriculture & Environment",
+      "exact_degree": "Environmental Science",
+      "primary_interest": "Research & Analysis",
+      "experience": "None"
+    },
+    "recommendation": {
+      "career_specialization": "Junior Assistant Environmental Policy Analyst",
+      "reasoning": "Based on your Diploma in Environmental Science, your interest in Research & Analysis, and having None experience, you are perfectly aligned for this role."
+    }
+  },
+  {
+    "id": 185,
+    "conditions": {
+      "education_level": "Diploma",
+      "field_of_study": "Agriculture & Environment",
+      "exact_degree": "Environmental Science",
+      "primary_interest": "Research & Analysis",
+      "experience": "1-3 Years"
+    },
+    "recommendation": {
+      "career_specialization": "Assistant Environmental Policy Analyst",
+      "reasoning": "Based on your Diploma in Environmental Science, your interest in Research & Analysis, and having 1-3 Years experience, you are perfectly aligned for this role."
+    }
+  },
+  {
+    "id": 186,
+    "conditions": {
+      "education_level": "Diploma",
+      "field_of_study": "Agriculture & Environment",
+      "exact_degree": "Environmental Science",
+      "primary_interest": "Research & Analysis",
+      "experience": "3+ Years"
+    },
+    "recommendation": {
+      "career_specialization": "Assistant Environmental Policy Analyst",
+      "reasoning": "Based on your Diploma in Environmental Science, your interest in Research & Analysis, and having 3+ Years experience, you are perfectly aligned for this role."
+    }
+  },
+  {
+    "id": 187,
+    "conditions": {
+      "education_level": "Degree",
+      "field_of_study": "Agriculture & Environment",
+      "exact_degree": "Environmental Science",
+      "primary_interest": "Technical & Practical Application",
+      "experience": "None"
+    },
+    "recommendation": {
+      "career_specialization": "Junior Field Conservationist",
+      "reasoning": "Based on your Degree in Environmental Science, your interest in Technical & Practical Application, and having None experience, you are perfectly aligned for this role."
+    }
+  },
+  {
+    "id": 188,
+    "conditions": {
+      "education_level": "Degree",
+      "field_of_study": "Agriculture & Environment",
+      "exact_degree": "Environmental Science",
+      "primary_interest": "Technical & Practical Application",
+      "experience": "1-3 Years"
+    },
+    "recommendation": {
+      "career_specialization": "Field Conservationist",
+      "reasoning": "Based on your Degree in Environmental Science, your interest in Technical & Practical Application, and having 1-3 Years experience, you are perfectly aligned for this role."
+    }
+  },
+  {
+    "id": 189,
+    "conditions": {
+      "education_level": "Degree",
+      "field_of_study": "Agriculture & Environment",
+      "exact_degree": "Environmental Science",
+      "primary_interest": "Technical & Practical Application",
+      "experience": "3+ Years"
+    },
+    "recommendation": {
+      "career_specialization": "Senior Field Conservationist",
+      "reasoning": "Based on your Degree in Environmental Science, your interest in Technical & Practical Application, and having 3+ Years experience, you are perfectly aligned for this role."
+    }
+  },
+  {
+    "id": 190,
+    "conditions": {
+      "education_level": "Diploma",
+      "field_of_study": "Agriculture & Environment",
+      "exact_degree": "Environmental Science",
+      "primary_interest": "Technical & Practical Application",
+      "experience": "None"
+    },
+    "recommendation": {
+      "career_specialization": "Junior Assistant Field Conservationist",
+      "reasoning": "Based on your Diploma in Environmental Science, your interest in Technical & Practical Application, and having None experience, you are perfectly aligned for this role."
+    }
+  },
+  {
+    "id": 191,
+    "conditions": {
+      "education_level": "Diploma",
+      "field_of_study": "Agriculture & Environment",
+      "exact_degree": "Environmental Science",
+      "primary_interest": "Technical & Practical Application",
+      "experience": "1-3 Years"
+    },
+    "recommendation": {
+      "career_specialization": "Assistant Field Conservationist",
+      "reasoning": "Based on your Diploma in Environmental Science, your interest in Technical & Practical Application, and having 1-3 Years experience, you are perfectly aligned for this role."
+    }
+  },
+  {
+    "id": 192,
+    "conditions": {
+      "education_level": "Diploma",
+      "field_of_study": "Agriculture & Environment",
+      "exact_degree": "Environmental Science",
+      "primary_interest": "Technical & Practical Application",
+      "experience": "3+ Years"
+    },
+    "recommendation": {
+      "career_specialization": "Assistant Field Conservationist",
+      "reasoning": "Based on your Diploma in Environmental Science, your interest in Technical & Practical Application, and having 3+ Years experience, you are perfectly aligned for this role."
+    }
+  },
+  {
+    "id": 193,
+    "conditions": {
+      "field_of_study": "Agriculture & Environment",
+      "exact_degree": "Environmental Science"
+    },
+    "recommendation": {
+      "career_specialization": "Environmental Science Specialist",
+      "reasoning": "With your background in Environmental Science, you have a broad range of opportunities within the Agriculture & Environment sector."
+    }
+  },
+  {
+    "id": 194,
+    "conditions": {
+      "field_of_study": "Agriculture & Environment",
+      "exact_degree": "Agribusiness"
+    },
+    "recommendation": {
+      "career_specialization": "Agribusiness Specialist",
+      "reasoning": "With your background in Agribusiness, you have a broad range of opportunities within the Agriculture & Environment sector."
+    }
+  },
+  {
+    "id": 195,
+    "conditions": {
+      "field_of_study": "Agriculture & Environment",
+      "exact_degree": "Forestry"
+    },
+    "recommendation": {
+      "career_specialization": "Forestry Specialist",
+      "reasoning": "With your background in Forestry, you have a broad range of opportunities within the Agriculture & Environment sector."
+    }
+  }
+]

@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Advanced Career Advisor</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+    <div class="app-container">
+        <!-- Header -->
+        <header>
+            <h1>Advanced Career Advisor</h1>
+            <p>Find your precise career path based on your education, experience, and interests</p>
+        </header>
+
+        <!-- Main Content Area -->
+        <main>
+            <!-- Wizard Container -->
+            <div id="wizard-container" class="glass-card">
+                
+                <!-- Progress Bar -->
+                <div class="progress-bar-container">
+                    <div class="progress-bar" id="progress-bar"></div>
+                </div>
+
+                <!-- Step 1: Education Level -->
+                <div class="wizard-step active" id="step-1">
+                    <h2>What is your highest completed education level?</h2>
+                    <div class="options-grid">
+                        <button class="option-btn" data-value="Degree" data-field="education_level">Bachelor's Degree</button>
+                        <button class="option-btn" data-value="Diploma" data-field="education_level">Diploma / Associate Degree</button>
+                    </div>
+                </div>
+
+                <!-- Step 2: Experience -->
+                <div class="wizard-step" id="step-2">
+                    <h2>How much relevant work experience do you have?</h2>
+                    <div class="options-grid">
+                        <button class="option-btn" data-value="None" data-field="experience">None (Fresh Graduate)</button>
+                        <button class="option-btn" data-value="1-3 Years" data-field="experience">1 - 3 Years</button>
+                        <button class="option-btn" data-value="3+ Years" data-field="experience">3+ Years</button>
+                    </div>
+                    <div class="nav-buttons">
+                        <button class="nav-btn prev-btn" onclick="prevStep()">Back</button>
+                    </div>
+                </div>
+
+                <!-- Step 3: Current Work Status -->
+                <div class="wizard-step" id="step-3">
+                    <h2>What is your current employment status?</h2>
+                    <div class="options-grid">
+                        <button class="option-btn" data-value="Full-time" data-field="work_status">Full-time Employed</button>
+                        <button class="option-btn" data-value="Part-time" data-field="work_status">Part-time Employed</button>
+                        <button class="option-btn" data-value="Freelancing" data-field="work_status">Freelancing</button>
+                        <button class="option-btn" data-value="Unemployed" data-field="work_status">Unemployed / Seeking Work</button>
+                    </div>
+                    <div class="nav-buttons">
+                        <button class="nav-btn prev-btn" onclick="prevStep()">Back</button>
+                    </div>
+                </div>
+
+                <!-- Step 4: Field of Study -->
+                <div class="wizard-step" id="step-4">
+                    <h2>Which faculty or broad field did you graduate from?</h2>
+                    <div class="options-grid">
+                        <button class="option-btn" data-value="Medicine & Health Sciences" data-field="field_of_study">Medicine & Health Sciences</button>
+                        <button class="option-btn" data-value="Business & Economics" data-field="field_of_study">Business & Economics</button>
+                        <button class="option-btn" data-value="Engineering" data-field="field_of_study">Engineering</button>
+                        <button class="option-btn" data-value="Computing & IT" data-field="field_of_study">Computing & IT</button>
+                        <button class="option-btn" data-value="Hospitality & Tourism" data-field="field_of_study">Hospitality & Tourism</button>
+                        <button class="option-btn" data-value="Education & Arts" data-field="field_of_study">Education & Arts</button>
+                        <button class="option-btn" data-value="Law & Justice" data-field="field_of_study">Law & Justice</button>
+                        <button class="option-btn" data-value="Agriculture & Environment" data-field="field_of_study">Agriculture & Environment</button>
+                    </div>
+                    <div class="nav-buttons">
+                        <button class="nav-btn prev-btn" onclick="prevStep()">Back</button>
+                    </div>
+                </div>
+
+                <!-- Step 5: Exact Degree (Dynamic) -->
+                <div class="wizard-step" id="step-5">
+                    <h2>What exact course/degree did you complete?</h2>
+                    <div class="options-grid" id="dynamic-courses">
+                        <!-- Populated via JS -->
+                    </div>
+                    <div class="nav-buttons">
+                        <button class="nav-btn prev-btn" onclick="prevStep()">Back</button>
+                    </div>
+                </div>
+
+                <!-- Step 6: Primary Interest -->
+                <div class="wizard-step" id="step-6">
+                    <h2>What is your primary professional interest?</h2>
+                    <div class="options-grid">
+                        <button class="option-btn" data-value="Direct Care / Client Facing" data-field="primary_interest">Direct Care / Client Facing</button>
+                        <button class="option-btn" data-value="Research & Analysis" data-field="primary_interest">Research & Analysis</button>
+                        <button class="option-btn" data-value="Management & Leadership" data-field="primary_interest">Management & Leadership</button>
+                        <button class="option-btn" data-value="Technical & Practical Application" data-field="primary_interest">Technical & Practical Application</button>
+                    </div>
+                    <div class="nav-buttons">
+                        <button class="nav-btn prev-btn" onclick="prevStep()">Back</button>
+                    </div>
+                </div>
+
+                <!-- Step 7: Work Environment -->
+                <div class="wizard-step" id="step-7">
+                    <h2>What is your preferred work environment?</h2>
+                    <div class="options-grid">
+                        <button class="option-btn" data-value="Hospital / Clinic" data-field="work_environment">Hospital / Clinic</button>
+                        <button class="option-btn" data-value="Corporate Office" data-field="work_environment">Corporate Office</button>
+                        <button class="option-btn" data-value="Field / On-site" data-field="work_environment">Field / On-site</button>
+                        <button class="option-btn" data-value="Remote / Tech Lab" data-field="work_environment">Remote / Tech Lab</button>
+                        <button class="option-btn" data-value="School / Academic" data-field="work_environment">School / Academic</button>
+                    </div>
+                    <div class="nav-buttons">
+                        <button class="nav-btn prev-btn" onclick="prevStep()">Back</button>
+                    </div>
+                </div>
+
+                <!-- Step Loading -->
+                <div class="wizard-step" id="step-loading">
+                    <div class="loader-container">
+                        <div class="loader"></div>
+                        <p>Running advanced inference algorithm...</p>
+                    </div>
+                </div>
+
+            </div>
+
+            <!-- Results Container (Hidden by default) -->
+            <div id="results-container" class="glass-card hidden">
+                <div class="results-header">
+                    <h2>Your Tailored Career Recommendation</h2>
+                </div>
+                
+                <div class="result-card main-recommendation">
+                    <span class="label">Career Specialization</span>
+                    <h3 id="res-career">...</h3>
+                </div>
+
+                <div class="result-card reason-card">
+                    <span class="label">Explainable AI Reasoning</span>
+                    <p id="res-reasoning">...</p>
+                </div>
+
+                <button class="restart-btn" onclick="restartWizard()">Take Assessment Again</button>
+            </div>
+        </main>
+    </div>
+
+    <script src="{{ url_for('static', filename='script.js') }}"></script>
+</body>
+</html>
